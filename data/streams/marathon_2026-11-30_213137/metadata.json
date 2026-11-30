@@ -3,7 +3,7 @@
   "slug": "marathon",
   "title": "Marathon",
   "start_ts": 1796073636,
-  "end_ts": null,
+  "end_ts": 1796082985,
   "platforms": [
     "youtube",
     "twitch"
@@ -17,5 +17,7 @@
       "archive_id": "qmq9CvtI8zw",
       "start_ts": 1796073636
     }
-  ]
+  ],
+  "youtube_archive_id": "qmq9CvtI8zw",
+  "archive_is_source_vod": false
 }
