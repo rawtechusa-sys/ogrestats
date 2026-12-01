@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1795855324,
+  "updated_ts": 1796083219,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -894,7 +894,8 @@
     "grand_theft_auto_vi_grand_theft_auto_vi_grand_theft_auto_vi_feat_bob_lavari_gtav_2026-11-19_190916",
     "exhasuted_shooting_the_sht_for_a_bit_2026-11-20_015857",
     "random_stream_about_random_things_looking_for_asmongold_wig_2026-11-21_003233",
-    "kitchen_fkin_nightmares_2026-11-28_003259"
+    "kitchen_fkin_nightmares_2026-11-28_003259",
+    "marathon_2026-11-30_213137"
   ],
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10249,6 +10250,25 @@
       ],
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "marathon_2026-11-30_213137": {
+      "title": "Marathon",
+      "start_ts": 1796073636,
+      "youtube_archive_id": "qmq9CvtI8zw",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "qmq9CvtI8zw",
+          "start_ts": 1796073636
+        },
+        {
+          "archive_id": "FLk-qS_nTII",
+          "start_ts": 1796083187
+        }
+      ],
+      "source_vod_id": "MPS5blhYXUs",
+      "source_platform": "youtube"
     }
   },
   "donors": {
@@ -10495,6 +10515,22 @@
       }
     ],
     "mphickman": [
+      {
+        "ts": 1796075178,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "When I had my business, watching the iPad video was required as part of initiation. No joke.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796075045,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Rich, I\u2019ve been watching you since the slender man video. Birds",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794967606,
         "type": "superchat",
@@ -13953,6 +13989,22 @@
       }
     ],
     "885thBatmanFan": [
+      {
+        "ts": 1796082861,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Well, I'm using a service called DirectUnlocks and right now it's going through the process for me. It'll take me about 22 hours.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796082647,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Hey Rich. I never knew that paying a service to unlock a phone was such an involved process. Kind of a pain in the ass if you ask me.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794877252,
         "type": "superchat",
@@ -21626,6 +21678,14 @@
     ],
     "JRsGAM": [
       {
+        "ts": 1796074693,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 22 months",
+        "message": "Dramatic: Rich i love you be my santa daddy.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1793765897,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -21731,6 +21791,14 @@
       }
     ],
     "DigitalMelanin": [
+      {
+        "ts": 1796075495,
+        "type": "giftmembership",
+        "amount_usd": 19.9,
+        "amount_raw": "10 gifted memberships",
+        "message": "Sent 10 ReviewTechUSA2  gift memberships",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794969589,
         "type": "giftmembership",
@@ -22285,6 +22353,14 @@
       }
     ],
     "richandthebirds-rk2vc": [
+      {
+        "ts": 1796074779,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 ReviewTechUSA2  gift memberships",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794960650,
         "type": "giftmembership",
@@ -23537,6 +23613,14 @@
       }
     ],
     "Austin_Norris": [
+      {
+        "ts": 1796079926,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "I have balls of steel! tremendous balls! yuge balls! I am the way, the truth, the life. I am him and I will always be him! fear the wrath of the penetrators ropes! embrace all farts no matter the cost",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794961083,
         "type": "superchat",
@@ -27137,6 +27221,22 @@
       }
     ],
     "TheJostler": [
+      {
+        "ts": 1796077298,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I went from 167lbs to 180lbs this weekend lmao :skull:",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796074638,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 ReviewTechUSA2  gift memberships",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794971407,
         "type": "superchat",
@@ -46527,6 +46627,14 @@
       }
     ],
     "DarthOmegas": [
+      {
+        "ts": 1796075515,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "shout out to Cyber Sec. peeps, ya about to loose alot of sleep",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794621538,
         "type": "superchat",
@@ -69172,6 +69280,22 @@
     ],
     "brian-m9m": [
       {
+        "ts": 1796077588,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "DSP is on a weight loss drug . end of story",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796077231,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Rich there is no way that DSP has ever has done a thousand sit-ups",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1785809363,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -70133,6 +70257,38 @@
       }
     ],
     "respergu13": [
+      {
+        "ts": 1796082641,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Justice for Blade\u2019s foot !",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796081872,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Phil: Rich do one sit-up on stream!",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796077813,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Mr Rich! how sit-ups can you do ?",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796075923,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Phill: Rich you\u2019re jealous because I can do 1000 sit-ups. I\u2019m a great shape and I am grateful for that.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794965423,
         "type": "superchat",
@@ -74286,6 +74442,14 @@
     ],
     "SmokingSocks220": [
       {
+        "ts": 1796080537,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 20 months",
+        "message": "HAPPY LATE THANKSGIVING FATHER! Hope all is well:turkey:",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1793765747,
         "type": "membership",
         "amount_usd": 1.99,
@@ -74825,6 +74989,14 @@
       }
     ],
     "PPPs_HRT": [
+      {
+        "ts": 1796074721,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "Phil looks like he seen the fall of Constantinople",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794964897,
         "type": "superchat",
@@ -76157,6 +76329,38 @@
       }
     ],
     "Phoenix12157": [
+      {
+        "ts": 1796081779,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Wonderful touch feeling (love that video of yours)",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796079096,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "If you needed any more proof he may be gay, its an OPTION to have Jason dance on stage there in oil and get nearly naked.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796077718,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "if DSP wants us to believe he is in this greatest shape and constantly talks about it the burden of proof is on him. we are not obligated to believe him if he doesn't show proof.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796076125,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "drive home with me Father.....",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794879028,
         "type": "superchat",
@@ -96620,6 +96824,14 @@
     ],
     "niallwilliamson3540": [
       {
+        "ts": 1796075543,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "More marathon streams! Rich you are a man who doesn\u2019t care about sleep. Count them sheep motherfucker.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1794968593,
         "type": "superchat",
         "amount_usd": 2.7,
@@ -105002,6 +105214,14 @@
     ],
     "TheRomanVictor": [
       {
+        "ts": 1796080998,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 11 months",
+        "message": ":smiling_face_with_horns::smiling_face_with_horns::smiling_face_with_horns:",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1793746061,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -105083,6 +105303,22 @@
       }
     ],
     "change1ing": [
+      {
+        "ts": 1796081459,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Luuuuuuuuuuke, I am your faaaaatheeeer",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796075768,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "DSP is BirdMogging you, just an FYI.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794974027,
         "type": "superchat",
@@ -114327,6 +114563,22 @@
       }
     ],
     "rio.brando": [
+      {
+        "ts": 1796078642,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Rich lets get coffee Ill show you a noticeable dip",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796078465,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Phils bursts dip lower than GTA 6",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794964366,
         "type": "superchat",
@@ -138044,6 +138296,14 @@
     ],
     "Brenden.Sutton": [
       {
+        "ts": 1796075290,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 39 months",
+        "message": "council of manly men reporting in! I\u2019m hoping to get some herb later for I have college presentations all week! :face_with_rolling_eyes: your shoulders relaxed? Mine ain\u2019t",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1794965545,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -151612,6 +151872,14 @@
     ],
     "tougeruzbay": [
       {
+        "ts": 1796081942,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Look at Andypants gaming review on GTA6",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1794618518,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -159083,6 +159351,14 @@
       }
     ],
     "0xym0r0nic": [
+      {
+        "ts": 1796077597,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "resubscribed (11 months)!",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794448900,
         "type": "sub",
@@ -168120,6 +168396,14 @@
     ],
     "nycbatista94": [
       {
+        "ts": 1796078659,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Just tried out the iphone duo, i have to be honest, get the 18 pro max\u2026felt that they should\u2019ve waited out",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1793768532,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -172775,6 +173059,14 @@
       }
     ],
     "Xenokaji": [
+      {
+        "ts": 1796081406,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Dong in a tong singing song is where it belongs",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1793759499,
         "type": "superchat",
@@ -185372,6 +185664,14 @@
     ],
     "DarkScamPhil": [
       {
+        "ts": 1796076282,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Dude said he does 1,000 sit-ups when he works out. 4 sets of 250 and a break in between to lift weights. All in about an hour. :face_with_tears_of_joy: Hoot wireless birds.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1794014948,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -188531,6 +188831,14 @@
       }
     ],
     "dublinpapi": [
+      {
+        "ts": 1796075475,
+        "type": "giftmembership",
+        "amount_usd": 39.8,
+        "amount_raw": "20 gifted memberships",
+        "message": "Sent 20 ReviewTechUSA2  gift memberships",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794618305,
         "type": "giftmembership",
@@ -213921,6 +214229,14 @@
       }
     ],
     "compositefrylock2973": [
+      {
+        "ts": 1796079569,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Keemstar hanging out with people younger than him and fake laughing is political",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1791585847,
         "type": "superchat",
@@ -269937,6 +270253,14 @@
       }
     ],
     "pizzas4breakfast": [
+      {
+        "ts": 1796081151,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "what what what is is wrong wrong with text to xhat chat chat? its its weirding me me me out out",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1712018937,
         "type": "membership",
@@ -558336,6 +558660,14 @@
     ],
     "Orange_Yoshi_64": [
       {
+        "ts": 1796082182,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 35 months",
+        "message": "I can't talk to you because YouTube censored my innocuous message. I am just exhausted at this point.",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1793844079,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -561700,6 +562032,14 @@
     ],
     "SignalRegulus": [
       {
+        "ts": 1796081306,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 ReviewTechUSA2  gift memberships",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1794453260,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -561885,6 +562225,14 @@
       }
     ],
     "smellyjellysamich": [
+      {
+        "ts": 1796078119,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "i love my rays traced",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1794880934,
         "type": "giftmembership",
@@ -563938,6 +564286,14 @@
     ],
     "TK-Ultra.051": [
       {
+        "ts": 1796075057,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Large Man Supporter!",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
         "ts": 1794010140,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -564283,6 +564639,38 @@
       }
     ],
     "RegulusRealms": [
+      {
+        "ts": 1796079933,
+        "type": "giftsub",
+        "amount_usd": 4.99,
+        "amount_raw": "1",
+        "message": "gifted 1 sub(s) to the community!",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796079523,
+        "type": "kicks",
+        "amount_usd": 0.1,
+        "amount_raw": "10 kicks",
+        "message": "gifted 10 Kicks!",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796076615,
+        "type": "kicks",
+        "amount_usd": 0.5,
+        "amount_raw": "50 kicks",
+        "message": "gifted 50 Kicks!",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
+      {
+        "ts": 1796074465,
+        "type": "giftsub",
+        "amount_usd": 4.99,
+        "amount_raw": "1",
+        "message": "gifted 1 sub(s) to the community!",
+        "stream_id": "marathon_2026-11-30_213137"
+      },
       {
         "ts": 1795827059,
         "type": "kicks",
