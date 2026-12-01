@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796083214,
+  "updated_ts": 1796110594,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -895,12 +895,13 @@
     "exhasuted_shooting_the_sht_for_a_bit_2026-11-20_015857",
     "random_stream_about_random_things_looking_for_asmongold_wig_2026-11-21_003233",
     "kitchen_fkin_nightmares_2026-11-28_003259",
-    "marathon_2026-11-30_213137"
+    "marathon_2026-11-30_213137",
+    "marathon_pt2_2026-12-01_014901"
   ],
   "commands": {
     "men": 6,
-    "eric": 290,
-    "phil": 650,
+    "eric": 291,
+    "phil": 651,
     "stan": 445,
     "masterchief": 171,
     "harman": 231,
@@ -1497,7 +1498,7 @@
     "hand": 1,
     "harmen": 1,
     "lavari": 3,
-    "dramatic": 1
+    "dramatic": 2
   },
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10871,9 +10872,54 @@
       ],
       "source_vod_id": "MPS5blhYXUs",
       "source_platform": "youtube"
+    },
+    "marathon_pt2_2026-12-01_014901": {
+      "title": "Marathon PT.2",
+      "start_ts": 1796089741,
+      "youtube_archive_id": "FLk-qS_nTII",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "FLk-qS_nTII",
+          "start_ts": 1796083187
+        }
+      ],
+      "source_vod_id": "ZgkaY1R-uxM",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1796105048,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2026-12-01_014901",
+      "message": "Eric: Review Tech USA , you think I\u2019m a drunk?",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796103889,
+      "username": "@richandthebirds-rk2vc",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2026-12-01_014901",
+      "message": "Dramatic: LUDWIG LUDWIG LUDWIG LUGWIG!",
+      "commands": [
+        "dramatic"
+      ]
+    },
+    {
+      "ts": 1796092967,
+      "username": "@richandthebirds-rk2vc",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2026-12-01_014901",
+      "message": "Phil: The illuminati was founded on May 1st 1776!",
+      "commands": [
+        "phil"
+      ]
+    },
     {
       "ts": 1796081872,
       "username": "@respergu13",
