@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1795855319,
+  "updated_ts": 1796083214,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -894,12 +894,13 @@
     "grand_theft_auto_vi_grand_theft_auto_vi_grand_theft_auto_vi_feat_bob_lavari_gtav_2026-11-19_190916",
     "exhasuted_shooting_the_sht_for_a_bit_2026-11-20_015857",
     "random_stream_about_random_things_looking_for_asmongold_wig_2026-11-21_003233",
-    "kitchen_fkin_nightmares_2026-11-28_003259"
+    "kitchen_fkin_nightmares_2026-11-28_003259",
+    "marathon_2026-11-30_213137"
   ],
   "commands": {
     "men": 6,
     "eric": 290,
-    "phil": 649,
+    "phil": 650,
     "stan": 445,
     "masterchief": 171,
     "harman": 231,
@@ -946,7 +947,7 @@
     "post": 1,
     "tired": 1,
     "specs": 2,
-    "phill": 9,
+    "phill": 10,
     "warmy": 1,
     "translation": 4,
     "tomorrow": 35,
@@ -1495,7 +1496,8 @@
     "batman": 1,
     "hand": 1,
     "harmen": 1,
-    "lavari": 3
+    "lavari": 3,
+    "dramatic": 1
   },
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10850,9 +10852,58 @@
       ],
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "marathon_2026-11-30_213137": {
+      "title": "Marathon",
+      "start_ts": 1796073636,
+      "youtube_archive_id": "qmq9CvtI8zw",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "qmq9CvtI8zw",
+          "start_ts": 1796073636
+        },
+        {
+          "archive_id": "FLk-qS_nTII",
+          "start_ts": 1796083187
+        }
+      ],
+      "source_vod_id": "MPS5blhYXUs",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1796081872,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "marathon_2026-11-30_213137",
+      "message": "Phil: Rich do one sit-up on stream!",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1796075923,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "marathon_2026-11-30_213137",
+      "message": "Phill: Rich you\u2019re jealous because I can do 1000 sit-ups. I\u2019m a great shape and I am grateful for that.",
+      "commands": [
+        "phill"
+      ]
+    },
+    {
+      "ts": 1796074693,
+      "username": "@JRsGAM",
+      "platform": "youtube",
+      "stream_id": "marathon_2026-11-30_213137",
+      "message": "Dramatic: Rich i love you be my santa daddy.",
+      "commands": [
+        "dramatic"
+      ]
+    },
     {
       "ts": 1795145136,
       "username": "iBLUEmyself",
