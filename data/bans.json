@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1795855339,
+  "updated_ts": 1796083232,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -160,7 +160,8 @@
     "grand_theft_auto_vi_grand_theft_auto_vi_grand_theft_auto_vi_feat_bob_lavari_gtav_2026-11-19_190916",
     "exhasuted_shooting_the_sht_for_a_bit_2026-11-20_015857",
     "random_stream_about_random_things_looking_for_asmongold_wig_2026-11-21_003233",
-    "kitchen_fkin_nightmares_2026-11-28_003259"
+    "kitchen_fkin_nightmares_2026-11-28_003259",
+    "marathon_2026-11-30_213137"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -1982,6 +1983,25 @@
       ],
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "marathon_2026-11-30_213137": {
+      "title": "Marathon",
+      "start_ts": 1796073636,
+      "youtube_archive_id": "qmq9CvtI8zw",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "qmq9CvtI8zw",
+          "start_ts": 1796073636
+        },
+        {
+          "archive_id": "FLk-qS_nTII",
+          "start_ts": 1796083187
+        }
+      ],
+      "source_vod_id": "MPS5blhYXUs",
+      "source_platform": "youtube"
     }
   },
   "users": {
