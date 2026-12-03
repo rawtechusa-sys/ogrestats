@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796169621,
+  "updated_ts": 1796256028,
   "snapshots": [
     {
       "ts": 1787021636,
@@ -727,6 +727,13 @@
       "ts": 1796169621,
       "date": "2026-12-02",
       "followers": 23512,
+      "subs": null,
+      "source": "daily"
+    },
+    {
+      "ts": 1796256028,
+      "date": "2026-12-03",
+      "followers": 23513,
       "subs": null,
       "source": "daily"
     }
