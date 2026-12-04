@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796369825,
+  "updated_ts": 1796370089,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1970,7 +1970,8 @@
     "kitchen_fkin_nightmares_2026-11-28_003259",
     "marathon_2026-11-30_213137",
     "marathon_pt2_2026-12-01_014901",
-    "a_marathon_for_men_by_men_feat_men_2026-12-03_193038"
+    "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+    "marathon_2026-12-04_073329"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35445,6 +35446,23 @@
       "avg_chat_mpm": 8.05,
       "avg_active_chatters": 18.69,
       "percent_paused": 67.7
+    },
+    "marathon_2026-12-04_073329": {
+      "stream_id": "marathon_2026-12-04_073329",
+      "title": "Marathon",
+      "start_ts": 1796369609,
+      "end_ts": 1796369669,
+      "duration_sec": 60,
+      "youtube_archive_id": null,
+      "source_platform": "kick",
+      "total_donations_usd": 0.0,
+      "donation_count": 0,
+      "donations_per_min": 0.0,
+      "peak_viewers": 36,
+      "avg_viewers": 36.0,
+      "avg_chat_mpm": 10.0,
+      "avg_active_chatters": 17.0,
+      "percent_paused": null
     }
   }
 }
