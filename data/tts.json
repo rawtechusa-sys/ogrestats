@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796110594,
+  "updated_ts": 1796369808,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -896,17 +896,18 @@
     "random_stream_about_random_things_looking_for_asmongold_wig_2026-11-21_003233",
     "kitchen_fkin_nightmares_2026-11-28_003259",
     "marathon_2026-11-30_213137",
-    "marathon_pt2_2026-12-01_014901"
+    "marathon_pt2_2026-12-01_014901",
+    "a_marathon_for_men_by_men_feat_men_2026-12-03_193038"
   ],
   "commands": {
     "men": 6,
-    "eric": 291,
-    "phil": 651,
-    "stan": 445,
+    "eric": 298,
+    "phil": 655,
+    "stan": 453,
     "masterchief": 171,
-    "harman": 231,
+    "harman": 234,
     "trump": 289,
-    "moist": 44,
+    "moist": 45,
     "dagoth": 5,
     "zesty": 37,
     "linus": 41,
@@ -925,7 +926,7 @@
     "hour": 2,
     "remember": 3,
     "theory": 5,
-    "dsp": 48,
+    "dsp": 55,
     "something": 3,
     "witch": 5,
     "agreement": 1,
@@ -964,7 +965,7 @@
     "krato": 1,
     "masucci": 1,
     "watchmojo": 1,
-    "said": 13,
+    "said": 14,
     "deadpool": 1,
     "news": 42,
     "guy": 5,
@@ -1282,7 +1283,7 @@
     "alert": 1,
     "neurotic": 1,
     "choose": 1,
-    "breaking": 8,
+    "breaking": 9,
     "krill": 1,
     "time": 1,
     "wars": 2,
@@ -1498,7 +1499,10 @@
     "hand": 1,
     "harmen": 1,
     "lavari": 3,
-    "dramatic": 2
+    "dramatic": 2,
+    "cc": 1,
+    "reviewxzibitusa": 1,
+    "smash": 1
   },
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10887,9 +10891,365 @@
       ],
       "source_vod_id": "ZgkaY1R-uxM",
       "source_platform": "youtube"
+    },
+    "a_marathon_for_men_by_men_feat_men_2026-12-03_193038": {
+      "title": "A Marathon For Men. By Men (Feat. Men)",
+      "start_ts": 1796325644,
+      "youtube_archive_id": "cHaTQp_1k_Q",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "cHaTQp_1k_Q",
+          "start_ts": 1796325644
+        }
+      ],
+      "source_vod_id": "BXxdVwOCykE",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1796368892,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Cheer100 Stan: Did someone say let's talk about piss? Pee on my nipple!",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796367556,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Eric: I\u2019m a man, but not a powerful man. Hold me !",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796366888,
+      "username": "@adambuskirk1990",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Smash: Biggest Letdown is....my career",
+      "commands": [
+        "smash"
+      ]
+    },
+    {
+      "ts": 1796361785,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Cheer100 Breaking: Democrats clinched their 260th seat, a milestone no party had reached in over three decades, by flipping a Republican-leaning district in southern Minnesota. First-time candidate Jake Johnson, 43, a former math teacher, defeated three-term Republican Brad Finstad.",
+      "commands": [
+        "breaking"
+      ]
+    },
+    {
+      "ts": 1796361187,
+      "username": "@richandthebirds-rk2vc",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Stan: put it in a bottle and breastfeed it to me!",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796361036,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Stan: I see a man watching grifters and it\u2019s making me excited ! Their lack of enthusiasm for breast mods is suspicious though. Mmmmm mmmm",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796359628,
+      "username": "@qb3540",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "DSP: Cluck! Cluck! Cluck! Yeah! OOOOO Cariboo!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796357120,
+      "username": "@DoubleAgentX-1",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "DSP: my haters wish they had my totally not ozempic body and my very intelligent brain. Stan: ooh damn right I wish I had your body. Now get over here and ride me like a motorcycle! Vroom Vroom!",
+      "commands": [
+        "dsp",
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796356599,
+      "username": "@PakConstitutionMurabit",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Phil: scratching pimple on my love musclefor 30min",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1796356202,
+      "username": "@lyokowarrior4296",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "dsp: youre a bigot if you say im on the spectrum",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796353952,
+      "username": "@yapyapjr8908",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Moist: Dsp literally said before poor people go the gym and that he has money.",
+      "commands": [
+        "moist"
+      ]
+    },
+    {
+      "ts": 1796353662,
+      "username": "@DrTSanchez1",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Stan: C\u00f3mete mi dulce carne, papi.Orina en mi pelo",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796353362,
+      "username": "@compositefrylock2973",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "ReviewXzibitUSA: yo dawg I got kino casino watching DSP watching kino casino watching a DSP video.",
+      "commands": [
+        "reviewxzibitusa"
+      ]
+    },
+    {
+      "ts": 1796352509,
+      "username": "@PhilsLostDoorDashShrimp",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Dsp:oh my eeeeeeeeeeeeee Stan: oh yeah eeeeeeeeeee",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796352325,
+      "username": "@AK86-e4l",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Phil: If I did it, people would forget the May First Burst",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1796351560,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Cheer500 DSP: The size of my hog is no one's business but my own. You are making Kat cry now... stop being gay about my amazing penis. Sorry Kat, sorry honey!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796348597,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Eric: Review Tech USA, I can do 1000 sit ups too",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796347261,
+      "username": "dublinpapi",
+      "platform": "twitch",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Cheer500 Harman: Yes, it is physically possible to do 1,000 sit-ups in a day\u2014usually broken into smaller sets across the day\u2014though doing it daily isn\u2019t recommended for most people. High-volume sit-ups mostly build muscular endurance rather than visible abs, and they carry a high risk of soreness, lower back or neck strain, and overuse injury",
+      "commands": [
+        "harman"
+      ]
+    },
+    {
+      "ts": 1796346775,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Eric: Review Tech USA, let's have some beers duude",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796346225,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Cheer500 Harman: Phil! Phil! Phil! I want some Smash JT! He wears a Nintendo Mario hat which makes him superior like my man DNA!",
+      "commands": [
+        "harman"
+      ]
+    },
+    {
+      "ts": 1796345278,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Dsp: Banned banned banned banned banned banned",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796343109,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Eric: Do me next, Richie,mmm yeah yeh yeh mmm yeh",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796342700,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Cheer200 Eric: Rich if you don't watch my buddy Smash JT tonight, my dad will come to your house and steal your seltzers!",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796340222,
+      "username": "@yapyapjr8908",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Dsp: Kat is the reason im not angry anymore. Ever since I've met her its been the best life.",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796338282,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Cheer200 Hows it going Rich. What's up?! Did you catch NVIDIA\u2019s CEO in Congress today?? When they hit him with \u201cDid you drop $25M on Trump\u2019s ballroom?\u201d this man deadass said: \u201cWe donated $25 million, not for President Trump\u2019s ballroom, for the United States ballroom, because we believe it is such a beautiful symbol. The White House is such a beautiful symbol of the United States. And it was our honor to help upgrade the White House for the American people.\u201d \ud83d\ude06",
+      "commands": [
+        "said"
+      ]
+    },
+    {
+      "ts": 1796334809,
+      "username": "@niallwilliamson3540",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Phil: The Real Real Game Awards hosted by me Phillip Burnell. Best game goes to Custer\u2019s Revenge. Man he had a big dick.",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1796332439,
+      "username": "@Selene_Graves",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Stan: I need to poop. You want a pic of my turd?",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796331902,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Harman: You want good, you want Nintendo!! Doooo!!",
+      "commands": [
+        "harman"
+      ]
+    },
+    {
+      "ts": 1796331621,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Cheer1000 Stan: Did someone say Young Man? There's no need to be down... because I'm already down here farting!",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796331154,
+      "username": "@AK86-e4l",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Phil: The platforming is a major issue with Belmont's Curse",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1796331050,
+      "username": "@richandthebirds-rk2vc",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Eric: mmm meat meat meat meat RTU meat meat meat!",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796330844,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Eric: Review Tech USA, I wish you Merry Christmas!",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796327581,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "Dsp: Ack!! I fell down aff hucking hic hole, now my yass is in herb ahdee!! Tasty banana. It's aff hucking Fact!! Ack ack!! I wanna mail you a spoooon",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796326917,
+      "username": "@TheJostler",
+      "platform": "youtube",
+      "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+      "message": "CC: @elonmusk please help",
+      "commands": [
+        "cc"
+      ]
+    },
     {
       "ts": 1796105048,
       "username": "@respergu13",
