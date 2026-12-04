@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796369808,
+  "updated_ts": 1796370073,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -897,7 +897,8 @@
     "kitchen_fkin_nightmares_2026-11-28_003259",
     "marathon_2026-11-30_213137",
     "marathon_pt2_2026-12-01_014901",
-    "a_marathon_for_men_by_men_feat_men_2026-12-03_193038"
+    "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
+    "marathon_2026-12-04_073329"
   ],
   "commands": {
     "men": 6,
@@ -10906,6 +10907,16 @@
       ],
       "source_vod_id": "BXxdVwOCykE",
       "source_platform": "youtube"
+    },
+    "marathon_2026-12-04_073329": {
+      "title": "Marathon",
+      "start_ts": 1796369609,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": null,
+      "source_platform": "kick"
     }
   },
   "messages": [
