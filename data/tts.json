@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796370073,
+  "updated_ts": 1796456238,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -898,16 +898,17 @@
     "marathon_2026-11-30_213137",
     "marathon_pt2_2026-12-01_014901",
     "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
-    "marathon_2026-12-04_073329"
+    "marathon_2026-12-04_073329",
+    "im_pissed_off_lets_chat_2026-12-05_025001"
   ],
   "commands": {
     "men": 6,
-    "eric": 298,
+    "eric": 299,
     "phil": 655,
-    "stan": 453,
+    "stan": 455,
     "masterchief": 171,
     "harman": 234,
-    "trump": 289,
+    "trump": 290,
     "moist": 45,
     "dagoth": 5,
     "zesty": 37,
@@ -1503,7 +1504,9 @@
     "dramatic": 2,
     "cc": 1,
     "reviewxzibitusa": 1,
-    "smash": 1
+    "smash": 1,
+    "bob": 5,
+    "bishops": 1
   },
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10917,9 +10920,96 @@
       "segments": null,
       "source_vod_id": null,
       "source_platform": "kick"
+    },
+    "im_pissed_off_lets_chat_2026-12-05_025001": {
+      "title": "I'm Pissed Off. Let's Chat",
+      "start_ts": 1796439030,
+      "youtube_archive_id": "I91ukjE0XpM",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "I91ukjE0XpM",
+          "start_ts": 1796439030
+        }
+      ],
+      "source_vod_id": null,
+      "source_platform": "twitch"
     }
   },
   "messages": [
+    {
+      "ts": 1796450947,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001",
+      "message": "Cheer200 John Jay College studies commissioned by the US bishops: 4,392 priests were credibly accused of abuse against 10,667 victims between 1950 and 2002, out of roughly 110,000 priests who served in that period about 4%. A later John Jay report covering 2002\u20132019 added another 887 accused priests. So the US total across seven decades is around 5,300 credibly accused. Yeah Islam all sudden is a problem. Give me a break also it's 1 am I need dinner. Fuk off",
+      "commands": [
+        "bishops"
+      ]
+    },
+    {
+      "ts": 1796449683,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001",
+      "message": "Cheer100 Stan: Rich I promise you that I give you bits not to be your friend, but for you to pee on my nipple while I'm farting!",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796444215,
+      "username": "bloodygb2",
+      "platform": "twitch",
+      "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001",
+      "message": "Cheer100 Stan: move in silence but fart loudly, be a man ! Eric: mmmm a man, I wish I had one of those right now !",
+      "commands": [
+        "stan",
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796444004,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001",
+      "message": "Cheer100 bob: embracing the true power of the farts is based! All who dont embrace the farts will be subjected to the ass chambers! Those who dont succumb to the ass gas will be penetratrated by the penetrator in the darkness of the chamber. Trump: sweet Jesus what the fuck! Bob: dont make me get you again Donnie boy!",
+      "commands": [
+        "bob",
+        "trump"
+      ]
+    },
+    {
+      "ts": 1796441277,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001",
+      "message": "Cheer100  Bob: mmmmm big balls, yuge balls, massive balls, floppy balls, saggy balls, damp balls, hairy balls, ughhh yeaaa balls deep! There gona blow! Cheer100",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796440589,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001",
+      "message": "Cheer100 Cheer100  Bob: god dammit you old Italian fuck! I told your ass to leave YouTube and start an only men account! It is the future! A platform for men, by men, for all of menkind! A place where men can be hard and ready at all times! Physical therapy!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796440082,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001",
+      "message": "Cheer100 Cheer100  bob: discovery requires experimentation. A man among men will try 200. If this doesn't work the penetrator will come out and penetrate everything!",
+      "commands": [
+        "bob"
+      ]
+    },
     {
       "ts": 1796368892,
       "username": "evistosf",
