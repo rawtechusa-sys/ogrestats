@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796370091,
+  "updated_ts": 1796456256,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -164,7 +164,8 @@
     "marathon_2026-11-30_213137",
     "marathon_pt2_2026-12-01_014901",
     "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
-    "marathon_2026-12-04_073329"
+    "marathon_2026-12-04_073329",
+    "im_pissed_off_lets_chat_2026-12-05_025001"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2045,6 +2046,21 @@
       "segments": null,
       "source_vod_id": null,
       "source_platform": "kick"
+    },
+    "im_pissed_off_lets_chat_2026-12-05_025001": {
+      "title": "I'm Pissed Off. Let's Chat",
+      "start_ts": 1796439030,
+      "youtube_archive_id": "I91ukjE0XpM",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "I91ukjE0XpM",
+          "start_ts": 1796439030
+        }
+      ],
+      "source_vod_id": null,
+      "source_platform": "twitch"
     }
   },
   "users": {
@@ -4513,6 +4529,30 @@
           "moderator": "ReviewTechUSALIVE",
           "reason": null,
           "stream_id": "a_marathon_for_men_by_men_feat_men_2026-12-03_193038"
+        }
+      ]
+    },
+    "contrabandz06": {
+      "platforms": {
+        "twitch": {
+          "status": "banned",
+          "since": 1796450745,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "50256294"
+        }
+      },
+      "events": [
+        {
+          "ts": 1796450745,
+          "platform": "twitch",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001"
         }
       ]
     }
