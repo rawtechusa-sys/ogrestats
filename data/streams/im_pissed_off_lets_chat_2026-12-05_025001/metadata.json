@@ -3,10 +3,10 @@
   "slug": "im_pissed_off_lets_chat",
   "title": "I'm Pissed Off. Let's Chat",
   "start_ts": 1796439030,
-  "end_ts": null,
+  "end_ts": 1796452139,
   "platforms": [
-    "youtube",
     "twitch",
+    "youtube",
     "kick"
   ],
   "source_channel": "rtustreams",
@@ -17,5 +17,7 @@
       "archive_id": "I91ukjE0XpM",
       "start_ts": 1796439030
     }
-  ]
+  ],
+  "youtube_archive_id": "I91ukjE0XpM",
+  "archive_is_source_vod": false
 }
