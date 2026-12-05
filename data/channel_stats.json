@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796370089,
+  "updated_ts": 1796456254,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1971,7 +1971,8 @@
     "marathon_2026-11-30_213137",
     "marathon_pt2_2026-12-01_014901",
     "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
-    "marathon_2026-12-04_073329"
+    "marathon_2026-12-04_073329",
+    "im_pissed_off_lets_chat_2026-12-05_025001"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35463,6 +35464,23 @@
       "avg_chat_mpm": 10.0,
       "avg_active_chatters": 17.0,
       "percent_paused": null
+    },
+    "im_pissed_off_lets_chat_2026-12-05_025001": {
+      "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001",
+      "title": "I'm Pissed Off. Let's Chat",
+      "start_ts": 1796439030,
+      "end_ts": 1796456053,
+      "duration_sec": 17023,
+      "youtube_archive_id": "I91ukjE0XpM",
+      "source_platform": "twitch",
+      "total_donations_usd": 232.64,
+      "donation_count": 31,
+      "donations_per_min": 0.82,
+      "peak_viewers": 160,
+      "avg_viewers": 137.4,
+      "avg_chat_mpm": 5.62,
+      "avg_active_chatters": 12.6,
+      "percent_paused": 88.9
     }
   }
 }
