@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796456254,
+  "updated_ts": 1796715498,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1972,7 +1972,8 @@
     "marathon_pt2_2026-12-01_014901",
     "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
     "marathon_2026-12-04_073329",
-    "im_pissed_off_lets_chat_2026-12-05_025001"
+    "im_pissed_off_lets_chat_2026-12-05_025001",
+    "monday_marathon_full_12_hours_2026-12-07_193452"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35481,6 +35482,23 @@
       "avg_chat_mpm": 5.62,
       "avg_active_chatters": 12.6,
       "percent_paused": 88.9
+    },
+    "monday_marathon_full_12_hours_2026-12-07_193452": {
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "title": "Monday Marathon (FULL 12 HOURS)",
+      "start_ts": 1796671236,
+      "end_ts": 1796715280,
+      "duration_sec": 44044,
+      "youtube_archive_id": "QV6g3ujccsg",
+      "source_platform": "youtube",
+      "total_donations_usd": 626.96,
+      "donation_count": 151,
+      "donations_per_min": 0.8541,
+      "peak_viewers": 452,
+      "avg_viewers": 361.16,
+      "avg_chat_mpm": 6.5,
+      "avg_active_chatters": 16.78,
+      "percent_paused": 66.3
     }
   }
 }
