@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796456256,
+  "updated_ts": 1796715500,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -165,7 +165,8 @@
     "marathon_pt2_2026-12-01_014901",
     "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
     "marathon_2026-12-04_073329",
-    "im_pissed_off_lets_chat_2026-12-05_025001"
+    "im_pissed_off_lets_chat_2026-12-05_025001",
+    "monday_marathon_full_12_hours_2026-12-07_193452"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2061,6 +2062,21 @@
       ],
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "monday_marathon_full_12_hours_2026-12-07_193452": {
+      "title": "Monday Marathon (FULL 12 HOURS)",
+      "start_ts": 1796671236,
+      "youtube_archive_id": "QV6g3ujccsg",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "QV6g3ujccsg",
+          "start_ts": 1796671236
+        }
+      ],
+      "source_vod_id": "YXxpJK11At4",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -4553,6 +4569,89 @@
           "moderator": null,
           "reason": null,
           "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001"
+        }
+      ]
+    },
+    "Terraff6": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1796672918,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCK52sBjFy_POKRbS7jdSa5A"
+        }
+      },
+      "events": [
+        {
+          "ts": 1796672918,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+        }
+      ]
+    },
+    "scottdafoe2543": {
+      "platforms": {
+        "youtube": {
+          "status": "active",
+          "since": 1796675608.002726,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCEQkZnQxbZcfq4ULroz8Eow"
+        }
+      },
+      "events": [
+        {
+          "ts": 1796675608,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+          "inferred": true
+        },
+        {
+          "ts": 1796675584,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+        }
+      ]
+    },
+    "rudytrujillo4197": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1796683294,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UChCXrIXB9cX-cYAlrM67hpw"
+        }
+      },
+      "events": [
+        {
+          "ts": 1796683294,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
         }
       ]
     }
