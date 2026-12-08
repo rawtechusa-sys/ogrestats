@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796456242,
+  "updated_ts": 1796715487,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -899,7 +899,8 @@
     "marathon_pt2_2026-12-01_014901",
     "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
     "marathon_2026-12-04_073329",
-    "im_pissed_off_lets_chat_2026-12-05_025001"
+    "im_pissed_off_lets_chat_2026-12-05_025001",
+    "monday_marathon_full_12_hours_2026-12-07_193452"
   ],
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10328,6 +10329,21 @@
       ],
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "monday_marathon_full_12_hours_2026-12-07_193452": {
+      "title": "Monday Marathon (FULL 12 HOURS)",
+      "start_ts": 1796671236,
+      "youtube_archive_id": "QV6g3ujccsg",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "QV6g3ujccsg",
+          "start_ts": 1796671236
+        }
+      ],
+      "source_vod_id": "YXxpJK11At4",
+      "source_platform": "youtube"
     }
   },
   "donors": {
@@ -10574,6 +10590,14 @@
       }
     ],
     "mphickman": [
+      {
+        "ts": 1796693180,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Council of men. Tomorrow is my 27th birthday. Can I get some bird noises and a kiss for Carlos?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796075178,
         "type": "superchat",
@@ -11104,6 +11128,22 @@
       }
     ],
     "BloodyGB175": [
+      {
+        "ts": 1796714081,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "Eric: my twitter is at least good for some entertainment. Come on, admit it ! it gave you a good laugh here and there !",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796706136,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "Dsp: Pulsating chicken sandwiches are unsatisfactory to this man, but this song is satisfactory to me !",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796367556,
         "type": "superchat",
@@ -13693,6 +13733,22 @@
     ],
     "djjailbreak": [
       {
+        "ts": 1796673564,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "just emailed you a link to download it thanks dad",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796673236,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "hey bird family I have been working on my own dj mixer app for the past year and just released it let me know if you want a download link",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796330621,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -14554,6 +14610,14 @@
       }
     ],
     "trollmctrollington3693": [
+      {
+        "ts": 1796699205,
+        "type": "giftmembership",
+        "amount_usd": 39.8,
+        "amount_raw": "20 gifted memberships",
+        "message": "Sent 20 ReviewTechUSA2  gift memberships",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796357373,
         "type": "superchat",
@@ -19147,6 +19211,30 @@
     ],
     "evildetrution5426": [
       {
+        "ts": 1796704802,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "thank you braco, I am healed",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796691878,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "this is how you dont play Cho Aniki",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796690296,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "netflix quality viral tattoo",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796359801,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -21767,6 +21855,14 @@
     ],
     "PhilsLostDoorDashShrimp": [
       {
+        "ts": 1796679103,
+        "type": "superchat",
+        "amount_usd": 2.11,
+        "amount_raw": "A$2.99",
+        "message": "Scooter bros 12500 premium get 3 retrievals a day",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796353049,
         "type": "superchat",
         "amount_usd": 2.11,
@@ -21889,6 +21985,14 @@
     ],
     "JRsGAM": [
       {
+        "ts": 1796672776,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "DSP: I am a man please tip me it's not begging guys come on!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796074693,
         "type": "membership",
         "amount_usd": 1.99,
@@ -22002,6 +22106,30 @@
       }
     ],
     "DigitalMelanin": [
+      {
+        "ts": 1796710198,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: I have been watching a lot of Blade lately and it's tragic AF. His stump was leaking all over his floor and he had to go back to the ER.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796688682,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "DSP: I have never thrown a punch in my life but I have better technique than Floyd Mayweather. Wings doesn't stand a chance.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796673029,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 ReviewTechUSA2  gift memberships",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796075495,
         "type": "giftmembership",
@@ -22564,6 +22692,30 @@
       }
     ],
     "richandthebirds-rk2vc": [
+      {
+        "ts": 1796685126,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Dramatic: Bro Bro Bro Bro i serve the highest bro",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796683934,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Eric:REVIEW TECH USA! A B C D E F G H I NEED caulk",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796675149,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 ReviewTechUSA2  gift memberships",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796367063,
         "type": "superchat",
@@ -23880,6 +24032,54 @@
       }
     ],
     "Austin_Norris": [
+      {
+        "ts": 1796705346,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "grandma: ohhhh sweet Jesus! it burns! the pain, help me help help me! my ass won't stop violently spraying shit everywhere!. why taco bell why!?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796703766,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "bob: jesus christ stan what the fuck! Stan: whaaaat? you want in on this glory hole? Bob: mmmmmmmm! Eric wont survive the wrath of the penetrator! Eric: no daddy no!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796693347,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: attention all men! all councils! we are here to celebrate a maniversry of 27 years. the emporer of menkind demands 27 intro farts to celebrate!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796692516,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Bob: men, there those that said this day would never come. what are they to say now? the brown is calling. turds are inevitable! relax your anus! otherwise the brown will corrupt your souls!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796691068,
+        "type": "superchat",
+        "amount_usd": 20.0,
+        "amount_raw": "$20.00",
+        "message": "Bob: the universe in which i created from nonsensical horsefuckery, has a better plot and lore than project 7. fear the power of menkind! fear those who truly mastered the power of the farts! fear the penetrator!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796685050,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: I am a man. a man, among men. good evening my fellow men. are you hard and ready? are you ready to embrace the power of the farts? mmm yea yea mm",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796355618,
         "type": "superchat",
@@ -27295,6 +27495,14 @@
     ],
     "eskeroutcome2229": [
       {
+        "ts": 1796713916,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 27 months",
+        "message": "Should I support twitch instead of here?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1793421821,
         "type": "membership",
         "amount_usd": 1.99,
@@ -27552,6 +27760,38 @@
       }
     ],
     "TheJostler": [
+      {
+        "ts": 1796703515,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Stan: Well, time to stand at this glory hole and wonder who is at the other end. Ohhhh... ohhh yeah! Ugh. Oh! Eric: How you doin' Stanley? Doin good?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796696495,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bill Gates is too busy going after SmashJT",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796687055,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: They're imprisoned in Asmongold's house.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796683495,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 ReviewTechUSA2  gift memberships",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796353420,
         "type": "superchat",
@@ -42311,6 +42551,14 @@
     ],
     "Beard-CatT": [
       {
+        "ts": 1796674156,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 7 months",
+        "message": "hoot wireless",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1793222452,
         "type": "membership",
         "amount_usd": 1.99,
@@ -46957,6 +47205,22 @@
     ],
     "ShanesWorld25": [
       {
+        "ts": 1796672464,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 ReviewTechUSA2  gift memberships",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796672289,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 23 months",
+        "message": "what's up Rich, how you doing?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1787962561,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -47062,6 +47326,22 @@
       }
     ],
     "DarthOmegas": [
+      {
+        "ts": 1796692908,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: As I stare into the abyss it stares back in horror even the absolute of nothingness knows that it can not escape Bob. I am the unstoppable force!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796680508,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: Overflowing Balls to the wall Christmas energy, we are all NPCs in Phills world. His business is bursting at the may 1st seams",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796075515,
         "type": "superchat",
@@ -69999,6 +70279,14 @@
     ],
     "75.": [
       {
+        "ts": 1796675090,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "U see trump forgot the midterms happened",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796096363,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -70851,6 +71139,14 @@
     ],
     "Gaminglechuga": [
       {
+        "ts": 1796676214,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "Hello bird father. I hope all is well.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1794019570,
         "type": "sub",
         "amount_usd": 5.99,
@@ -70892,6 +71188,46 @@
       }
     ],
     "respergu13": [
+      {
+        "ts": 1796699191,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Dsp: Review TechUSA, thanks for checking my legacy",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796687586,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Dsp: Rich, I can do 1000 situps and kick you arse!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796684027,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Eric: Review Tech USA, let's squash the beef dude",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796681041,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Dsp: Rich, you are welcomed to provide feedback",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796672711,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "For the turkey fund",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796357195,
         "type": "superchat",
@@ -72543,6 +72879,30 @@
     ],
     "KayNubbs": [
       {
+        "ts": 1796708709,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Bar Harmon stock now. Well.That\u2019s about it. See ya",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796680958,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "To not end up on Rich\u2019s no donate list",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796675200,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 ReviewTechUSA2  gift memberships",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796354738,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -73240,6 +73600,46 @@
       }
     ],
     "qb3540": [
+      {
+        "ts": 1796691126,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "So can u watch TV shows on Twitch, how much 4 u to watch Jojo Bizarre Adventures?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796689464,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "DSP is addicting even RGT got sih-Phil-lis",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796689086,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Not to mention all da broun/gray makes it look ask",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796688882,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "We need GTA4 Remaster, it runs bad even wih a 4090",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796688405,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "DisThursday Bob Lavari present da Large Man Awards",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796364695,
         "type": "superchat",
@@ -76289,6 +76689,14 @@
     ],
     "sean-reagan": [
       {
+        "ts": 1796678304,
+        "type": "superchat",
+        "amount_usd": 19.99,
+        "amount_raw": "$19.99",
+        "message": "I passively listened to a random 6-figure view YouTube video essay roasting Bethesda today. Somewhere in the middle the creator compared Bethesda\u2019s panhandling their community to DSP. Love seeing Phil come up in the wild",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1794878694,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -77140,6 +77548,78 @@
       }
     ],
     "Phoenix12157": [
+      {
+        "ts": 1796696672,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: Stop eating cock",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796695941,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: Boids Boids Boids Boids BOIDS BOIDS BOIDS!!! FUCK I love it. ahhhh I need it in my man hole.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796691114,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Atozy has a vid on the kid hacker who released gta 6 early....9 years prison",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796683751,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: Birds Birds BIRDS BIRDS FUCKIN BIRDS! .....FART LARGE and let me tickle your ear lobe.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796681751,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "No they never banned me but Jesus....",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796681490,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I once donated like five bucks to DSP and didn't say anything for fear of ban yet his chat was immediately suspicious because I didn't say anything",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796681100,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "dsp reviews drywall",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796679728,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "You mean you dont want a man in spandex to fart in your face?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796678368,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Nipple tassel santa suite when?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796338082,
         "type": "superchat",
@@ -81809,6 +82289,38 @@
     ],
     "jeffery-tucker": [
       {
+        "ts": 1796678888,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Use the Ryde Me app. It's a taxi service. You can pay an extra $100 to skip the ride.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796675869,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "That was lady Gaga, lmao.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796673302,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "You been keeping up with the Tupac Tapes drama? Angie Martinez did a Netflix doc on the interview she did with Pac in 96. She didn't release it then it and the doc misrepresented him so much.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796673192,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 28 months",
+        "message": "Licking ass and menstruating vagina!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796350738,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -82026,6 +82538,14 @@
       }
     ],
     "TheMysteriousDrifter": [
+      {
+        "ts": 1796679031,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 24 months",
+        "message": "Joined!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1793412842,
         "type": "membership",
@@ -85824,6 +86344,14 @@
       }
     ],
     "DoubleAgentX-1": [
+      {
+        "ts": 1796698567,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Dagoth: John and Howard's response to Phil is oddly our only way of seeing how Phil is in person. kinda makes me wish Leanna did one. imagine the dirt she has on Phil after living with him for years.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796357120,
         "type": "superchat",
@@ -91237,6 +91765,70 @@
     ],
     "evistosf": [
       {
+        "ts": 1796707761,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 (door_knock) Eric: Rich it\u2019s time for the pants pisser to do his thing! (Peeing) Bob: No Eric! Bad Chud! You should know better than that! Even Stanley wouldn\u2019t do that indoors! Stan: Well to be fair since I moved to Hell I can neither pee nor poop! I think it\u2019s part of my punishment! (yoda)",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796705265,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: Richard I am Bob Lavari and I am video game platform agnostic however I must state that the sight of your tipples makes Kat cry and Eric get hard!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796689559,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Dsp: Listen all you streamers and detractors... Those clips of me you are stealing are my intellectual property! You are making Kat cry. I'm sorry honey, I'm sorry.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796687009,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Stan: Shit piling up! Oh man some guys have all the luck!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796686753,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Dsp: Listen Toe Tickler Timmy, provide immediate support or I will be forced to drop the ban hammer on you! Zesty: Oh Phil you make me feel worthless and dirty when you berate me for not contributing support! I am not worthy of your May first burst! Stan: I am a river unto my people, do you thirst for my burst Toe Tickler Timmy? (thwomp)",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796681734,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Stan: Rich you played my song and now I am here to pee on your nipple and also remind you that Eric has a HUGE cock! Eric: Rich, have you forgotten about my enormous genitals? Let's wrestle!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796679822,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: Rich is there some drama between Andy Pants, Asmongold, and Moist Critical? I hope they aren't fighting with drama. It's just jokes! Please discuss.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796678430,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: Let there be Men and Birds and Phil and let the heavens ring whenever he achieves a milestone and a pack rip!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796449683,
         "type": "bits",
         "amount_usd": 1.0,
@@ -92818,6 +93410,22 @@
       }
     ],
     "Insomniac416": [
+      {
+        "ts": 1796681281,
+        "type": "superchat",
+        "amount_usd": 20.1,
+        "amount_raw": "CA$27.99",
+        "message": "You can give phil advice but no matter how clear and concise you are with it, phil will be staring at a wall waiting for his door dash shrimp",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796681026,
+        "type": "superchat",
+        "amount_usd": 5.02,
+        "amount_raw": "CA$6.99",
+        "message": "when i get back chat better be acting right or i\u2019ll have to take away your PS Quintupilzation and no happiness allowed unless i tell you to smile",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1794898106,
         "type": "giftmembership",
@@ -97810,6 +98418,22 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1796674085,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Will you do GamerfromMars docs on Twitch?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796672863,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "Did you see the GamerfromMars doc on The Irate Gamer? It\u2019s actually really interesting.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796334809,
         "type": "superchat",
@@ -106241,6 +106865,14 @@
     ],
     "TheRomanVictor": [
       {
+        "ts": 1796676290,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 ReviewTechUSA2  gift memberships",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796080998,
         "type": "membership",
         "amount_usd": 1.99,
@@ -106330,6 +106962,22 @@
       }
     ],
     "change1ing": [
+      {
+        "ts": 1796708961,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I swear half of all Youtube content is people talking about their performance on Youtube",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796672851,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Phil: I committed MasterGate on May 1st. bababooey",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796356718,
         "type": "superchat",
@@ -107358,6 +108006,14 @@
       }
     ],
     "Keldoh3ad": [
+      {
+        "ts": 1796674213,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 42 months",
+        "message": "Chuck Schumer announced his retirement, signaling he's not going to pretend to even to fight for any progressive legislation. He serves Israel over US",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1794444076,
         "type": "superchat",
@@ -109239,6 +109895,14 @@
     ],
     "PeterGriffinTAD": [
       {
+        "ts": 1796673529,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "SoCal is getting so much rain and flooding as well",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1793743451,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -110061,6 +110725,38 @@
     ],
     "octropia": [
       {
+        "ts": 1796696172,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 You see wings is striking breaking banquet? Richard if there\u2019s any route you don\u2019t want to go down its this one.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796695043,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 I love cities up north like nyc and Boston but I don\u2019t think I could live there \ud83d\ude22 i don\u2019t do well in the cold I get sluggish and miserable I\u2019d rather be in 90 degrees vs 30. Here in Georgia the humidity gets crazy",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796694392,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 my Phil lore is a bit rusty but is this project 7 stuff the reason Phil quit being friends with them? What\u2019s the whole story rich if u know",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796674813,
+        "type": "bits",
+        "amount_usd": 0.5,
+        "amount_raw": "50 bits",
+        "message": "Cheer50 this relaxing music is calming bringing back childhood memories for some reason. Like I\u2019m a child shopping at a Macy\u2019s or Kohl\u2019s inside the mall. I miss sears lol",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796354724,
         "type": "bits",
         "amount_usd": 1.0,
@@ -110294,6 +110990,22 @@
       }
     ],
     "rtusburritoeattingbrother": [
+      {
+        "ts": 1796709727,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "The Passion of the Chud",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796702806,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 64 months",
+        "message": "Men and Birds and Men",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796329151,
         "type": "superchat",
@@ -114919,6 +115631,22 @@
     ],
     "WiiklyReviews": [
       {
+        "ts": 1796681746,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "So I'll say this. I one time got donated $50. I was more than appreciative. I dont expect donations or subs but people know im very humble and caring.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796681582,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I'll donate to RTU any day cause he loves us all!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796351082,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -115742,6 +116470,22 @@
       }
     ],
     "rio.brando": [
+      {
+        "ts": 1796697438,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "So asmongold wants Tucker arrested for learning who he is and being disgusted as well as criticizing daddy. House of cards is more stable than his ego",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796696946,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 16 months",
+        "message": "men",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796094754,
         "type": "giftmembership",
@@ -117016,6 +117760,14 @@
       }
     ],
     "RandyRen6": [
+      {
+        "ts": 1796673035,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "Hey Rich",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1793769706,
         "type": "sub",
@@ -119554,6 +120306,14 @@
       }
     ],
     "SventheArcticFox": [
+      {
+        "ts": 1796674037,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 22 months",
+        "message": "I'm happy for your progress! You look really good!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1794009544,
         "type": "membership",
@@ -134907,6 +135667,14 @@
     ],
     "anythingandeverything5593": [
       {
+        "ts": 1796680582,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "breaking secular talk video multiple republicans open to impeach trump 1 hour or so ago",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796341410,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -139562,6 +140330,62 @@
       }
     ],
     "Brenden.Sutton": [
+      {
+        "ts": 1796704120,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "I have 1 of 3 college finals knocked out & I feel accomplished! Love to all! My girlfriend and I wish all here a happy Christmas! I got herb called strawberry cough & amnesia! Amazing cross! Birds!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796703481,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "I have James\u2019s autobiography on audible! He\u2019s on the spectrum that\u2019s why; he is for real angry no faking that type of anger I would know! I am too",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796703251,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Does anyone here remember the XBOX exclusive republic commando? Prequels era Star Wars before revenge of the sith! A true classic of a banger for xbox",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796703105,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "I\u2019m on the John watching the stream living the dream! I hated this guy, AVGN wiped the floor with all of the copy cats! Chris included! Not comedic",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796698779,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "I\u2019m watching the stream on my phone & showing my mother the Roy Cohn doc from HBO & she\u2019s speechless! I wonder how many republicans know about this man\u2019s history but such is such as I guess! Big birds",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796676632,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "I watched the HBO 2019 doc on Roy Cohn the closeted lawyer who schooled our leader! Fun fact; trump was able to get concrete during a union beef! 1981",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796676412,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "I just saved myself $250 by looking before buying! I love Pink Floyd so when the label announced an animals 50th deluxe edition I was intrigued but this is a massive ripoff! Thanks Roger! Big birds \u270c\ud83c\udffb",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796368460,
         "type": "superchat",
@@ -145529,6 +146353,14 @@
     ],
     "devinlyda": [
       {
+        "ts": 1796705582,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Emoguy: There it goes, boys. Melatonin baby.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1794461522,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -147230,6 +148062,14 @@
       }
     ],
     "ricfatino26": [
+      {
+        "ts": 1796673077,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 17 months",
+        "message": "21 applause salute for Selene's cat? RIP",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1793402467,
         "type": "membership",
@@ -151921,6 +152761,30 @@
     ],
     "adambuskirk1990": [
       {
+        "ts": 1796709925,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Most of his time is spent plowing that pikachu",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796701562,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Does Taco Bell give you the runs?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796688923,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Are we about to witness you become Walter White from Breaking Bad (there's an episode all about a Fly being in their meth lab)",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796366888,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -152348,6 +153212,14 @@
       }
     ],
     "SonicOmega5000": [
+      {
+        "ts": 1796676547,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Hey, Rich, after what I dealt with at work last Saturday, I wanted to ask: do you remember your first retail Karen encounter?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1784961129,
         "type": "superchat",
@@ -153250,6 +154122,14 @@
       }
     ],
     "tougeruzbay": [
+      {
+        "ts": 1796697703,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: I just got, I am hard and alive like a limped shaft out of a mummy casket. Rich the GTA reviews are tremendously uncanny and we need to review",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796327130,
         "type": "superchat",
@@ -159337,6 +160217,14 @@
     ],
     "HaunchoJackHD": [
       {
+        "ts": 1796703851,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "I think the pc gta 6 will be like the enhanced gta 5 or they will try to milk a third time and release a good of port then the enhanced",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1790645220,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -160026,6 +160914,14 @@
       }
     ],
     "Pocketdocket1": [
+      {
+        "ts": 1796693548,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 19 months",
+        "message": "Asmon smelled so much it made his gf sick",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1790303759,
         "type": "membership",
@@ -162284,6 +163180,86 @@
       }
     ],
     "violationentertainment": [
+      {
+        "ts": 1796709631,
+        "type": "superchat",
+        "amount_usd": 3.53,
+        "amount_raw": "A$5.00",
+        "message": "Eric: Ara wawahara rahawa hurroo? Harra harra rahoo! Awa hawaraha wahara roohoo? Hawwa hawwa hahoo! Aha rawahawa hahawa roowoo? Rawooo!!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796708694,
+        "type": "superchat",
+        "amount_usd": 1.41,
+        "amount_raw": "A$2.00",
+        "message": "Stan: \u304a\u3070\u3042\u3061\u3083\u3093 \u3070\u3042 \u3070\u3042 \u3070\u3042\u3070 \u3093\u3093\u3093\u3093\u3093\u3093 \u3093\u3093 \u3093\u3093 \u3093\u3093",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796706911,
+        "type": "superchat",
+        "amount_usd": 1.41,
+        "amount_raw": "A$2.00",
+        "message": "Bob: \ud83d\udc83\ud83c\udfff\ud83d\udc83\ud83c\udffe\ud83d\udc83\ud83c\udffd\ud83d\udc83\ud83c\udffc\ud83d\udc83\ud83c\udffb:woman_dancing: mmmMmm :hole:",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796695055,
+        "type": "superchat",
+        "amount_usd": 3.53,
+        "amount_raw": "A$5.00",
+        "message": "Stan:ooooO Listen! UR gettin grandpa Excited, ooo, spread yorch heaks and, just, go to town. Peon my knee pil, While, I'm, farrrtinnnnnnnn! Ooo yeh!!!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796686115,
+        "type": "superchat",
+        "amount_usd": 3.53,
+        "amount_raw": "A$5.00",
+        "message": "Bob:My money long, my pockets deep. We smokin runtz, cuttin straight to the bricks. I'm Him!! I continue to Bee him!! Thish it ain't nothin to me, man",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796679829,
+        "type": "superchat",
+        "amount_usd": 1.41,
+        "amount_raw": "A$2.00",
+        "message": "Bob: Stroke the meet.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796677105,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 ReviewTechUSA2  gift memberships",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796675766,
+        "type": "superchat",
+        "amount_usd": 1.41,
+        "amount_raw": "A$2.00",
+        "message": "Dsp:po po po po ker face po po po ker face,hmama",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796674773,
+        "type": "superchat",
+        "amount_usd": 1.41,
+        "amount_raw": "A$2.00",
+        "message": "Eric:Ruff!!Ruff ruff!R Ruff,Ruf ruff Ruff!r Ruff!!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796672690,
+        "type": "superchat",
+        "amount_usd": 1.41,
+        "amount_raw": "A$2.00",
+        "message": "Dsp:Owabowt U kis mife hucky nass,& lik mibe alls!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796366342,
         "type": "superchat",
@@ -164822,6 +165798,14 @@
       }
     ],
     "FreedomtowerStudios": [
+      {
+        "ts": 1796698840,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Phill's shits are ROBUST Logs",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1794875752,
         "type": "membership",
@@ -186075,6 +187059,14 @@
     ],
     "G_styl3z617": [
       {
+        "ts": 1796673506,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "1000",
+        "message": "Birds",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1795116302,
         "type": "sub",
         "amount_usd": 5.99,
@@ -186698,6 +187690,14 @@
       }
     ],
     "ZenMaster335": [
+      {
+        "ts": 1796672578,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "What up rich! Random: DSP reminds me of Mr.Noodles from Sesame Street :P",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1794012393,
         "type": "sub",
@@ -188455,6 +189455,14 @@
     ],
     "Rassleholic": [
       {
+        "ts": 1796700594,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 58 months",
+        "message": "Anybody wanna join my webring?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1793065271,
         "type": "membership",
         "amount_usd": 1.99,
@@ -188718,6 +189726,14 @@
       }
     ],
     "MrVinny36": [
+      {
+        "ts": 1796673820,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 41 months",
+        "message": "Hey Rich I hope you are well.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1782618495,
         "type": "membership",
@@ -189529,6 +190545,14 @@
     ],
     "mcnasty72": [
       {
+        "ts": 1796683554,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 16 months",
+        "message": "did you see the jim bakker doc on netflix?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796363715,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -189934,6 +190958,14 @@
       }
     ],
     "kjabmusic": [
+      {
+        "ts": 1796711452,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Rich I have an exam. It\u2019s almost 2 am. Any advice?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1782441893,
         "type": "superchat",
@@ -236957,6 +237989,22 @@
     ],
     "RSk3pt1c": [
       {
+        "ts": 1796708508,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "RIch other streamers are playing the PC port just go to the high seas and download it you know you want to",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796707400,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Been playing the unofficial GTA 6 PC port runs pretty good game looks great at 60FPS+ and they added mod menu support which is great",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1794898748,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -272276,6 +273324,14 @@
       }
     ],
     "natsueli275": [
+      {
+        "ts": 1796682000,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 31 months",
+        "message": "Birds",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1711925876,
         "type": "superchat",
@@ -459363,6 +460419,22 @@
     ],
     "agentjosh0007": [
       {
+        "ts": 1796702776,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "How to be a villain for a retro gamer: get a cheap Halloween costume from spirit Halloween, make ur voice sound demonic, wear a black hoodie",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796691572,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "One thing I hate about DSP in the past is that he had a big hate bon er on Hideo Kojima all because he was terrible at metal gear and didn\u2019t understand the plot",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796361944,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -552335,6 +553407,14 @@
     ],
     "ZombiefiedGamerSeries": [
       {
+        "ts": 1796675698,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Do you know Steve Shives? I vaguely recall you do? I ask as I rediscovered him and my brain cannot shake that you had a run in with him at some point.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1628993467,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -559749,6 +560829,14 @@
     ],
     "ReviewDSPhilUSA": [
       {
+        "ts": 1796699830,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 12 months",
+        "message": "Can't wait for Phil to do a Project 220 series. jk",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796439714,
         "type": "sub",
         "amount_usd": 5.99,
@@ -560297,6 +561385,38 @@
     ],
     "iamseanmccarthy": [
       {
+        "ts": 1796690474,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "DSP: It\u2019s ironic how Project 7 during my Curly from the Three Stooges days didn\u2019t go viral, but my stream from May 1st, 2016 did. Man, I should\u2019ve done OnlyFlem. Bob: I\u2019d buy that for a dollar, Philly",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796686054,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Remember, make sure to donate to Rich\u2019s #StuffMyTurkey fund for money so he doesn\u2019t use an Xbox Series S as toilet paper and can get a free turkey.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796685494,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Phil: I can answer that. I\u2019ve been meaning to change my life and get back at the haters, detrackacktors and Tevin. I\u2019ve already spent thousands.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796673027,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Harman: Nintendo knights, jokes aside, we need to come together. We also need to support RTU\u2019s #StuffMyTurkey fund to feed his AI companion, Bob.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1788830301,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -560446,6 +561566,14 @@
       }
     ],
     "Orange_Yoshi_64": [
+      {
+        "ts": 1796673955,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: Rich I have to talk to you. I don't know if you are a good fit for the review tech usa brand. I will be hiring Phillip Burnell as Reviewtechusa.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796329634,
         "type": "superchat",
@@ -563089,6 +564217,22 @@
     ],
     "TheRatzor": [
       {
+        "ts": 1796707354,
+        "type": "superchat",
+        "amount_usd": 1.17,
+        "amount_raw": "NZ$2.00",
+        "message": "Will the Nvidia thing finally take Trump down!?",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796691510,
+        "type": "superchat",
+        "amount_usd": 1.17,
+        "amount_raw": "NZ$2.00",
+        "message": "Did rockstar F up not releasing on PC!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796362058,
         "type": "superchat",
         "amount_usd": 1.17,
@@ -564755,6 +565899,14 @@
     ],
     "Dingo_Jeff": [
       {
+        "ts": 1796672943,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "Love me bird father",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1794015086,
         "type": "sub",
         "amount_usd": 5.99,
@@ -565164,6 +566316,22 @@
       }
     ],
     "propakistaniamericantitan": [
+      {
+        "ts": 1796711152,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Rich I just sent an email of Republican in drag costume image. Also can we watch the clip I sent bro.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796698289,
+        "type": "bits",
+        "amount_usd": 2.0,
+        "amount_raw": "200 bits",
+        "message": "Cheer200 Hey Rich I was watching Dreamcast guy posted video today about rumored Sony patent adaptive super resolution allow to run every game over 100+frame rate. Though the issue it seems with this Sony's \"AI upscaling\" gets quietly renamed after everyone notices Kratos' beard turns to wet spaghetti whenever you spin the camera and the $1,500 price somehow climbs to $1,700 and gets called a bargain because it ships with a free HDMI cable. Look into this",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
       {
         "ts": 1796450947,
         "type": "bits",
@@ -566627,6 +567795,14 @@
     ],
     "RegulusRealms": [
       {
+        "ts": 1796678741,
+        "type": "kicks",
+        "amount_usd": 0.1,
+        "amount_raw": "10 kicks",
+        "message": "gifted 10 Kicks!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796326277,
         "type": "giftsub",
         "amount_usd": 4.99,
@@ -566785,6 +567961,22 @@
     ],
     "PakConstitutionMurabit": [
       {
+        "ts": 1796700034,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I emailed a recorded clip by MS NOW. it's very big",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796697386,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 47 months",
+        "message": "why this 25 years talking has vocal of 8 years kid",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
         "ts": 1796356599,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -566941,6 +568133,44 @@
         "amount_raw": "1000",
         "message": "resubscribed (4 months)!",
         "stream_id": "im_pissed_off_lets_chat_2026-12-05_025001"
+      }
+    ],
+    "evanpietrone": [
+      {
+        "ts": 1796672588,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Review tech USA is brought to you by Sprite Zero",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      }
+    ],
+    "Phantom_S2": [
+      {
+        "ts": 1796673382,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "subscribed!",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      }
+    ],
+    "885BatmanFan": [
+      {
+        "ts": 1796682527,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: \"No, Mr. Bond...I expect you to die.\"",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+      },
+      {
+        "ts": 1796675698,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "As entertaining as you are, Rich I think I'm gonna try to play a BioWare game to honor them. Even though, it seems to be a phase I grew out of, here.",
+        "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
       }
     ]
   }
