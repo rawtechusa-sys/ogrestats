@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796456238,
+  "updated_ts": 1796715483,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -899,19 +899,20 @@
     "marathon_pt2_2026-12-01_014901",
     "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
     "marathon_2026-12-04_073329",
-    "im_pissed_off_lets_chat_2026-12-05_025001"
+    "im_pissed_off_lets_chat_2026-12-05_025001",
+    "monday_marathon_full_12_hours_2026-12-07_193452"
   ],
   "commands": {
     "men": 6,
-    "eric": 299,
-    "phil": 655,
-    "stan": 455,
+    "eric": 306,
+    "phil": 657,
+    "stan": 462,
     "masterchief": 171,
-    "harman": 234,
+    "harman": 235,
     "trump": 290,
     "moist": 45,
-    "dagoth": 5,
-    "zesty": 37,
+    "dagoth": 6,
+    "zesty": 38,
     "linus": 41,
     "grandpa": 29,
     "girlfriend": 11,
@@ -922,13 +923,13 @@
     "glados": 5,
     "kratos": 25,
     "doom": 27,
-    "emoguy": 4,
+    "emoguy": 5,
     "chat": 2,
-    "grandma": 3,
+    "grandma": 4,
     "hour": 2,
     "remember": 3,
     "theory": 5,
-    "dsp": 55,
+    "dsp": 64,
     "something": 3,
     "witch": 5,
     "agreement": 1,
@@ -1143,7 +1144,7 @@
     "reviewbrielarsonusa": 1,
     "ties": 1,
     "fight": 1,
-    "ask": 2,
+    "ask": 3,
     "subject": 1,
     "horror": 1,
     "spoiler": 3,
@@ -1410,7 +1411,7 @@
     "pros": 1,
     "cons": 1,
     "soon": 1,
-    "random": 1,
+    "random": 2,
     "meeting": 1,
     "stuff": 1,
     "kelly": 1,
@@ -1501,12 +1502,13 @@
     "hand": 1,
     "harmen": 1,
     "lavari": 3,
-    "dramatic": 2,
+    "dramatic": 3,
     "cc": 1,
     "reviewxzibitusa": 1,
     "smash": 1,
-    "bob": 5,
-    "bishops": 1
+    "bob": 28,
+    "bishops": 1,
+    "gamer": 1
   },
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10935,9 +10937,503 @@
       ],
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "monday_marathon_full_12_hours_2026-12-07_193452": {
+      "title": "Monday Marathon (FULL 12 HOURS)",
+      "start_ts": 1796671236,
+      "youtube_archive_id": "QV6g3ujccsg",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "QV6g3ujccsg",
+          "start_ts": 1796671236
+        }
+      ],
+      "source_vod_id": "YXxpJK11At4",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1796714081,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Eric: my twitter is at least good for some entertainment. Come on, admit it ! it gave you a good laugh here and there !",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796710198,
+      "username": "@DigitalMelanin",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: I have been watching a lot of Blade lately and it's tragic AF. His stump was leaking all over his floor and he had to go back to the ER.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796709631,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Eric: Ara wawahara rahawa hurroo? Harra harra rahoo! Awa hawaraha wahara roohoo? Hawwa hawwa hahoo! Aha rawahawa hahawa roowoo? Rawooo!!",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796708694,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Stan: \u304a\u3070\u3042\u3061\u3083\u3093 \u3070\u3042 \u3070\u3042 \u3070\u3042\u3070 \u3093\u3093\u3093\u3093\u3093\u3093 \u3093\u3093 \u3093\u3093 \u3093\u3093",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796707761,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Cheer100 (door_knock) Eric: Rich it\u2019s time for the pants pisser to do his thing! (Peeing) Bob: No Eric! Bad Chud! You should know better than that! Even Stanley wouldn\u2019t do that indoors! Stan: Well to be fair since I moved to Hell I can neither pee nor poop! I think it\u2019s part of my punishment! (yoda)",
+      "commands": [
+        "eric",
+        "bob",
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796706911,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: \ud83d\udc83\ud83c\udfff\ud83d\udc83\ud83c\udffe\ud83d\udc83\ud83c\udffd\ud83d\udc83\ud83c\udffc\ud83d\udc83\ud83c\udffb:woman_dancing: mmmMmm :hole:",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796706136,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Dsp: Pulsating chicken sandwiches are unsatisfactory to this man, but this song is satisfactory to me !",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796705582,
+      "username": "@devinlyda",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Emoguy: There it goes, boys. Melatonin baby.",
+      "commands": [
+        "emoguy"
+      ]
+    },
+    {
+      "ts": 1796705346,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "grandma: ohhhh sweet Jesus! it burns! the pain, help me help help me! my ass won't stop violently spraying shit everywhere!. why taco bell why!?",
+      "commands": [
+        "grandma"
+      ]
+    },
+    {
+      "ts": 1796705265,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Cheer100 Bob: Richard I am Bob Lavari and I am video game platform agnostic however I must state that the sight of your tipples makes Kat cry and Eric get hard!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796703766,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "bob: jesus christ stan what the fuck! Stan: whaaaat? you want in on this glory hole? Bob: mmmmmmmm! Eric wont survive the wrath of the penetrator! Eric: no daddy no!",
+      "commands": [
+        "bob",
+        "stan",
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796703515,
+      "username": "@TheJostler",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Stan: Well, time to stand at this glory hole and wonder who is at the other end. Ohhhh... ohhh yeah! Ugh. Oh! Eric: How you doin' Stanley? Doin good?",
+      "commands": [
+        "stan",
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796702776,
+      "username": "@agentjosh0007",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "How to be a villain for a retro gamer: get a cheap Halloween costume from spirit Halloween, make ur voice sound demonic, wear a black hoodie",
+      "commands": [
+        "gamer"
+      ]
+    },
+    {
+      "ts": 1796699191,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Dsp: Review TechUSA, thanks for checking my legacy",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796698567,
+      "username": "@DoubleAgentX-1",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Dagoth: John and Howard's response to Phil is oddly our only way of seeing how Phil is in person. kinda makes me wish Leanna did one. imagine the dirt she has on Phil after living with him for years.",
+      "commands": [
+        "dagoth"
+      ]
+    },
+    {
+      "ts": 1796697703,
+      "username": "@tougeruzbay",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: I just got, I am hard and alive like a limped shaft out of a mummy casket. Rich the GTA reviews are tremendously uncanny and we need to review",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796696672,
+      "username": "@Phoenix12157",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: Stop eating cock",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796695941,
+      "username": "@Phoenix12157",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: Boids Boids Boids Boids BOIDS BOIDS BOIDS!!! FUCK I love it. ahhhh I need it in my man hole.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796693347,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: attention all men! all councils! we are here to celebrate a maniversry of 27 years. the emporer of menkind demands 27 intro farts to celebrate!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796692908,
+      "username": "@DarthOmegas",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: As I stare into the abyss it stares back in horror even the absolute of nothingness knows that it can not escape Bob. I am the unstoppable force!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796692516,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: men, there those that said this day would never come. what are they to say now? the brown is calling. turds are inevitable! relax your anus! otherwise the brown will corrupt your souls!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796691068,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: the universe in which i created from nonsensical horsefuckery, has a better plot and lore than project 7. fear the power of menkind! fear those who truly mastered the power of the farts! fear the penetrator!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796690474,
+      "username": "@iamseanmccarthy",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "DSP: It\u2019s ironic how Project 7 during my Curly from the Three Stooges days didn\u2019t go viral, but my stream from May 1st, 2016 did. Man, I should\u2019ve done OnlyFlem. Bob: I\u2019d buy that for a dollar, Philly",
+      "commands": [
+        "dsp",
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796689559,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Cheer100 Dsp: Listen all you streamers and detractors... Those clips of me you are stealing are my intellectual property! You are making Kat cry. I'm sorry honey, I'm sorry.",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796688682,
+      "username": "@DigitalMelanin",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "DSP: I have never thrown a punch in my life but I have better technique than Floyd Mayweather. Wings doesn't stand a chance.",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796687586,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Dsp: Rich, I can do 1000 situps and kick you arse!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796687055,
+      "username": "@TheJostler",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: They're imprisoned in Asmongold's house.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796687009,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Cheer100 Stan: Shit piling up! Oh man some guys have all the luck!",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796686753,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Cheer100 Dsp: Listen Toe Tickler Timmy, provide immediate support or I will be forced to drop the ban hammer on you! Zesty: Oh Phil you make me feel worthless and dirty when you berate me for not contributing support! I am not worthy of your May first burst! Stan: I am a river unto my people, do you thirst for my burst Toe Tickler Timmy? (thwomp)",
+      "commands": [
+        "dsp",
+        "zesty",
+        "stan"
+      ]
+    },
+    {
+      "ts": 1796685494,
+      "username": "@iamseanmccarthy",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Phil: I can answer that. I\u2019ve been meaning to change my life and get back at the haters, detrackacktors and Tevin. I\u2019ve already spent thousands.",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1796685126,
+      "username": "@richandthebirds-rk2vc",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Dramatic: Bro Bro Bro Bro i serve the highest bro",
+      "commands": [
+        "dramatic"
+      ]
+    },
+    {
+      "ts": 1796685050,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: I am a man. a man, among men. good evening my fellow men. are you hard and ready? are you ready to embrace the power of the farts? mmm yea yea mm",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796684027,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Eric: Review Tech USA, let's squash the beef dude",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796683751,
+      "username": "@Phoenix12157",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: Birds Birds BIRDS BIRDS FUCKIN BIRDS! .....FART LARGE and let me tickle your ear lobe.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796682527,
+      "username": "@885BatmanFan",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: \"No, Mr. Bond...I expect you to die.\"",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796681734,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Cheer100 Stan: Rich you played my song and now I am here to pee on your nipple and also remind you that Eric has a HUGE cock! Eric: Rich, have you forgotten about my enormous genitals? Let's wrestle!",
+      "commands": [
+        "stan",
+        "eric"
+      ]
+    },
+    {
+      "ts": 1796681041,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Dsp: Rich, you are welcomed to provide feedback",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796680508,
+      "username": "@DarthOmegas",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: Overflowing Balls to the wall Christmas energy, we are all NPCs in Phills world. His business is bursting at the may 1st seams",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796679829,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: Stroke the meet.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796679822,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Cheer100 Bob: Rich is there some drama between Andy Pants, Asmongold, and Moist Critical? I hope they aren't fighting with drama. It's just jokes! Please discuss.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796678430,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Cheer100 Bob: Let there be Men and Birds and Phil and let the heavens ring whenever he achieves a milestone and a pack rip!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796676547,
+      "username": "@SonicOmega5000",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Hey, Rich, after what I dealt with at work last Saturday, I wanted to ask: do you remember your first retail Karen encounter?",
+      "commands": [
+        "ask"
+      ]
+    },
+    {
+      "ts": 1796673955,
+      "username": "@Orange_Yoshi_64",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Bob: Rich I have to talk to you. I don't know if you are a good fit for the review tech usa brand. I will be hiring Phillip Burnell as Reviewtechusa.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1796673027,
+      "username": "@iamseanmccarthy",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Harman: Nintendo knights, jokes aside, we need to come together. We also need to support RTU\u2019s #StuffMyTurkey fund to feed his AI companion, Bob.",
+      "commands": [
+        "harman"
+      ]
+    },
+    {
+      "ts": 1796672851,
+      "username": "@change1ing",
+      "platform": "youtube",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "Phil: I committed MasterGate on May 1st. bababooey",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1796672776,
+      "username": "JRsGAM",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "DSP: I am a man please tip me it's not begging guys come on!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1796672578,
+      "username": "ZenMaster335",
+      "platform": "twitch",
+      "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452",
+      "message": "What up rich! Random: DSP reminds me of Mr.Noodles from Sesame Street :P",
+      "commands": [
+        "random"
+      ]
+    },
     {
       "ts": 1796450947,
       "username": "propakistaniamericantitan",
