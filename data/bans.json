@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796715500,
+  "updated_ts": 1796974485,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -166,7 +166,8 @@
     "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
     "marathon_2026-12-04_073329",
     "im_pissed_off_lets_chat_2026-12-05_025001",
-    "monday_marathon_full_12_hours_2026-12-07_193452"
+    "monday_marathon_full_12_hours_2026-12-07_193452",
+    "very_stoned_and_watching_the_game_awards_2026-12-10_225131"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2077,6 +2078,21 @@
       ],
       "source_vod_id": "YXxpJK11At4",
       "source_platform": "youtube"
+    },
+    "very_stoned_and_watching_the_game_awards_2026-12-10_225131": {
+      "title": "Very Stoned And Watching The Game Awards",
+      "start_ts": 1796943111,
+      "youtube_archive_id": "RYjsJDo6MII",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "RYjsJDo6MII",
+          "start_ts": 1796943111
+        }
+      ],
+      "source_vod_id": null,
+      "source_platform": "twitch"
     }
   },
   "users": {
