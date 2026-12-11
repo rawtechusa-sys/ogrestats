@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796715498,
+  "updated_ts": 1796974483,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1973,7 +1973,8 @@
     "a_marathon_for_men_by_men_feat_men_2026-12-03_193038",
     "marathon_2026-12-04_073329",
     "im_pissed_off_lets_chat_2026-12-05_025001",
-    "monday_marathon_full_12_hours_2026-12-07_193452"
+    "monday_marathon_full_12_hours_2026-12-07_193452",
+    "very_stoned_and_watching_the_game_awards_2026-12-10_225131"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35499,6 +35500,23 @@
       "avg_chat_mpm": 6.5,
       "avg_active_chatters": 16.78,
       "percent_paused": 66.3
+    },
+    "very_stoned_and_watching_the_game_awards_2026-12-10_225131": {
+      "stream_id": "very_stoned_and_watching_the_game_awards_2026-12-10_225131",
+      "title": "Very Stoned And Watching The Game Awards",
+      "start_ts": 1796943111,
+      "end_ts": 1796974235,
+      "duration_sec": 31124,
+      "youtube_archive_id": "RYjsJDo6MII",
+      "source_platform": "twitch",
+      "total_donations_usd": 339.08,
+      "donation_count": 99,
+      "donations_per_min": 0.6537,
+      "peak_viewers": 223,
+      "avg_viewers": 177.67,
+      "avg_chat_mpm": 9.07,
+      "avg_active_chatters": 20.28,
+      "percent_paused": 26.5
     }
   }
 }
