@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796974467,
+  "updated_ts": 1797145762,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -901,7 +901,8 @@
     "marathon_2026-12-04_073329",
     "im_pissed_off_lets_chat_2026-12-05_025001",
     "monday_marathon_full_12_hours_2026-12-07_193452",
-    "very_stoned_and_watching_the_game_awards_2026-12-10_225131"
+    "very_stoned_and_watching_the_game_awards_2026-12-10_225131",
+    "a_random_stream_for_random_menand_women_2026-12-12_232923"
   ],
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10356,6 +10357,21 @@
         {
           "archive_id": "RYjsJDo6MII",
           "start_ts": 1796943111
+        }
+      ],
+      "source_vod_id": null,
+      "source_platform": "twitch"
+    },
+    "a_random_stream_for_random_menand_women_2026-12-12_232923": {
+      "title": "A Random Stream For Random Men...And Women",
+      "start_ts": 1797118193,
+      "youtube_archive_id": "e5r8qBPGe9w",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "e5r8qBPGe9w",
+          "start_ts": 1797118193
         }
       ],
       "source_vod_id": null,
@@ -44731,6 +44747,14 @@
     ],
     "misslekaboom": [
       {
+        "ts": 1797120377,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "1000",
+        "message": "resubscribed (8 months)!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1794618275,
         "type": "sub",
         "amount_usd": 5.99,
@@ -45517,6 +45541,14 @@
     ],
     "VariousMelons": [
       {
+        "ts": 1797142572,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "You're still streaming? I went to a whole concert.",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1795844013,
         "type": "sub",
         "amount_usd": 5.99,
@@ -45550,6 +45582,22 @@
       }
     ],
     "nialldude3": [
+      {
+        "ts": 1797132396,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Rich have you reacted to anything this stream other than Mr Burnell? Seems like awhile since you did a stream like this",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797120077,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 StutteringThrust is a man who gives happy endings",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1796957824,
         "type": "bits",
@@ -45857,6 +45905,14 @@
     ],
     "burrito_massuci": [
       {
+        "ts": 1797141726,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1795830867,
         "type": "sub",
         "amount_usd": 5.99,
@@ -45948,6 +46004,14 @@
       }
     ],
     "BloodyGB2": [
+      {
+        "ts": 1797123396,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1796961010,
         "type": "giftsub",
@@ -46078,6 +46142,30 @@
       }
     ],
     "J0stler": [
+      {
+        "ts": 1797133692,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797128803,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797119058,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1796954348,
         "type": "giftsub",
@@ -46312,6 +46400,14 @@
       }
     ],
     "BradicalPrime": [
+      {
+        "ts": 1797133672,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1795847341,
         "type": "giftsub",
@@ -91853,6 +91949,30 @@
     ],
     "evistosf": [
       {
+        "ts": 1797140869,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Dsp: Oh Rich! Like you I had many problems completing this mission. What\u2019s worse is that support had been weak and I haven\u2019t made all my milestones. If the whales don\u2019t start showing support I might have to quit streaming the most popular game ever created! Of course I could finish this game like I do all my other streamed games.",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797138952,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: Season\u2019s Greetings Richard! What would you like Santa Claus to bring you this year? I can have a word with him because Santa and I play Bocce every Sunday at the Old Man Club. I was thinking maybe you would like a small form factor PC that can play games and breast porn too!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797130935,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 (door_knock) Stan: Good evening Richard and Happy Holidays! It\u2019s me, a normal man living in Hell and thinking about my choices. Speaking of choices, would you like to get a coffee with me? I am afraid you can\u2019t get iced coffee down here, just the hot kind! Oh yeah baby!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1796973017,
         "type": "bits",
         "amount_usd": 1.0,
@@ -112300,6 +112420,14 @@
       }
     ],
     "Juicyb00ch": [
+      {
+        "ts": 1797119765,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1796957255,
         "type": "giftsub",
@@ -178717,6 +178845,14 @@
     ],
     "fiftypesos03": [
       {
+        "ts": 1797123060,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Eric: My milkshake brings all the boys to the yard. And they're like, it's better than yours. Damn right it's better than yours. I can teach you, but I have to charge.",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1796439122,
         "type": "sub",
         "amount_usd": 5.99,
@@ -179515,6 +179651,30 @@
     ],
     "mars_185": [
       {
+        "ts": 1797129647,
+        "type": "bits",
+        "amount_usd": 10.0,
+        "amount_raw": "1000 bits",
+        "message": "Cheer1000 I've lived in NYC my whole life. Been having to travel to New Jersey for work. But finally got an apartment in Jersey. So no more travel to and from soon.",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797128691,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 stuck in a 30 min slow down on the GW bridge. Bless me bird father.",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797128223,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 if you ever do another Gordon ramsay stream. You should check out Hotel Hell.",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1795116209,
         "type": "sub",
         "amount_usd": 5.99,
@@ -180008,6 +180168,14 @@
       }
     ],
     "Masokista93": [
+      {
+        "ts": 1797120155,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "resubscribed (5 months)!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1792374986,
         "type": "sub",
@@ -183277,6 +183445,14 @@
     ],
     "phillippaulburnell": [
       {
+        "ts": 1797133693,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1795830005,
         "type": "giftsub",
         "amount_usd": 29.95,
@@ -183344,6 +183520,22 @@
       }
     ],
     "bloodygb2": [
+      {
+        "ts": 1797128910,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: I\u2019m not just a man, I am the man ! My ass speaks for itself !",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797127860,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Dsp: I am a man, a man with an ass. And as such i find the fact people focus on my moobs deplorable. How dare you take attention away from my robust ass !",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1796967190,
         "type": "bits",
@@ -186484,6 +186676,38 @@
       }
     ],
     "chevydude454": [
+      {
+        "ts": 1797142835,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: Men! I have a tremendously tremendous yuge, critically important announcement. Believe me. I farted! It was robust. It was meaningful! My ass hurts! Embrace the true power of the farts! Beware of the brown side!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797142453,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: apparently there is a glitch to where you can have Lucia running around topless. unleash the nipple lazers! This game is very childish friendly. Boobs are life!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797135662,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: on today's episode of Florida man. A creature of walmart strikes again!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797135486,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100  Bob: men, stop everything your doing! A man among men has arrived! It time to get hard and blow some loads! Ropes will fly! Stan: oooh fuck yea let's get Some woooooo! Holy shit loads are flying everywhere! Trump: sweet Jesus, what the fuck!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1796964276,
         "type": "bits",
@@ -189756,6 +189980,22 @@
       }
     ],
     "respergu": [
+      {
+        "ts": 1797133923,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Eric: Review Tech USA , how dare you talk about my buddy Stuttering Craig !",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797133779,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Eric: review tech USA stream until Monday",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1796968514,
         "type": "bits",
@@ -561693,6 +561933,22 @@
     ],
     "JackOfBarbs": [
       {
+        "ts": 1797133663,
+        "type": "giftsub",
+        "amount_usd": 59.9,
+        "amount_raw": "10 1000",
+        "message": "gifted 10 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797133521,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "Enjoying some Claude Theft Auto after a long shift today... Have a good stream, Rich!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1795121875,
         "type": "sub",
         "amount_usd": 5.99,
@@ -564261,6 +564517,14 @@
     ],
     "crunchy_denim": [
       {
+        "ts": 1797133697,
+        "type": "giftsub",
+        "amount_usd": 11.98,
+        "amount_raw": "2 1000",
+        "message": "gifted 2 subs to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1796965089,
         "type": "bits",
         "amount_usd": 1.0,
@@ -566553,6 +566817,14 @@
     ],
     "stuckinthebackturds": [
       {
+        "ts": 1797119028,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "1000",
+        "message": "Balls in buttholes!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1793224825,
         "type": "sub",
         "amount_usd": 5.99,
@@ -566996,6 +567268,38 @@
       }
     ],
     "propakistaniamericantitan": [
+      {
+        "ts": 1797129534,
+        "type": "bits",
+        "amount_usd": 2.0,
+        "amount_raw": "200 bits",
+        "message": "Cheer200 two things did you saw the email I sent to you pete hegseth and entire Republican dressed up as trans \ud83d\ude06. Also just sent another email related to a YouTuber reacting to Iran sending birthday cake to Israel. Followed by 6 israelis citizens were arrested that woe",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797120499,
+        "type": "bits",
+        "amount_usd": 0.5,
+        "amount_raw": "50 bits",
+        "message": "Cheer50 Dreamcast guy made video about that viral game devs. Should we watch his reaction? I haven't watched full of it.",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797120247,
+        "type": "bits",
+        "amount_usd": 2.0,
+        "amount_raw": "200 bits",
+        "message": "Cheer200 As a Muslim I will NEVER say silent Milwaukee mosque is the breaking point. Millions of Muslims and anti-Trump forces are uniting on the brink of a full-blown domestic explosion. Republicans and pro-Zionist evangelicals: get your radar up now. Whatever comes next is on you. This is the warning sign for all Republicans and pro-Zionist evangelicals. To my brother and sister Muslim don't be afraid. Its all revealing by itself the zionist are revealing themselves.",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
+        "ts": 1797119756,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 What's up Rich",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
       {
         "ts": 1796970498,
         "type": "bits",
@@ -568507,6 +568811,14 @@
     ],
     "RegulusRealms": [
       {
+        "ts": 1797130973,
+        "type": "giftsub",
+        "amount_usd": 4.99,
+        "amount_raw": "1",
+        "message": "gifted 1 sub(s) to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      },
+      {
         "ts": 1796946289,
         "type": "kicks",
         "amount_usd": 0.01,
@@ -568987,6 +569299,26 @@
         "amount_raw": "100 bits",
         "message": "Cheer100 Bob: I'm gonna come over and unfuck your boomer attitude over these games. You gotta be CHILL AS FUCK MAN! JUST RELAX AND RUB ONE OUT LIKE BOBBY THE HOLE EXPLORER!",
         "stream_id": "very_stoned_and_watching_the_game_awards_2026-12-10_225131"
+      }
+    ],
+    "izzybellstar": [
+      {
+        "ts": 1797129849,
+        "type": "bits",
+        "amount_usd": 10.0,
+        "amount_raw": "1000 bits",
+        "message": "Cheer1000",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+      }
+    ],
+    "Mishael24sREAL": [
+      {
+        "ts": 1797133591,
+        "type": "giftsub",
+        "amount_usd": 24.95,
+        "amount_raw": "5",
+        "message": "gifted 5 sub(s) to the community!",
+        "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
       }
     ]
   }
