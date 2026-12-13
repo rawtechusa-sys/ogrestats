@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796974485,
+  "updated_ts": 1797145775,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -167,7 +167,8 @@
     "marathon_2026-12-04_073329",
     "im_pissed_off_lets_chat_2026-12-05_025001",
     "monday_marathon_full_12_hours_2026-12-07_193452",
-    "very_stoned_and_watching_the_game_awards_2026-12-10_225131"
+    "very_stoned_and_watching_the_game_awards_2026-12-10_225131",
+    "a_random_stream_for_random_menand_women_2026-12-12_232923"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2089,6 +2090,21 @@
         {
           "archive_id": "RYjsJDo6MII",
           "start_ts": 1796943111
+        }
+      ],
+      "source_vod_id": null,
+      "source_platform": "twitch"
+    },
+    "a_random_stream_for_random_menand_women_2026-12-12_232923": {
+      "title": "A Random Stream For Random Men...And Women",
+      "start_ts": 1797118193,
+      "youtube_archive_id": "e5r8qBPGe9w",
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": [
+        {
+          "archive_id": "e5r8qBPGe9w",
+          "start_ts": 1797118193
         }
       ],
       "source_vod_id": null,
@@ -4668,6 +4684,256 @@
           "moderator": null,
           "reason": null,
           "stream_id": "monday_marathon_full_12_hours_2026-12-07_193452"
+        }
+      ]
+    },
+    "thalegitimizer": {
+      "platforms": {
+        "twitch": {
+          "status": "banned",
+          "since": 1797120700,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "797977317"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797120700,
+          "platform": "twitch",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        }
+      ]
+    },
+    "DarthAmes32": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797120822,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "44625075"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797120822,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        }
+      ]
+    },
+    "rtusexslave": {
+      "platforms": {
+        "twitch": {
+          "status": "banned",
+          "since": 1797123849,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "1619178068"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797123849,
+          "platform": "twitch",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        }
+      ]
+    },
+    "toastychestnutsREAL": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797130317,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "44799388"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797130317,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        }
+      ]
+    },
+    "SneedCobain": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797135933,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 1,
+          "user_id": "26006286"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797135933,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        },
+        {
+          "ts": 1797132058,
+          "platform": "kick",
+          "type": "timeout",
+          "duration": 600,
+          "expires_ts": 1797132658,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": "No reason provided",
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        }
+      ]
+    },
+    "PhilLovesFuze": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797134243,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "74261465"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797134243,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        }
+      ]
+    },
+    "FuzeTheWholeTeam": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797134366,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "25773101"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797134366,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        }
+      ]
+    },
+    "Phil4Fuze": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797134497,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "115270536"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797134497,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        }
+      ]
+    },
+    "momentum_appreciator": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797134601,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "85057567"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797134601,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
+        }
+      ]
+    },
+    "DonkKongAthon": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797134987,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "74167637"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797134987,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_random_stream_for_random_menand_women_2026-12-12_232923"
         }
       ]
     }
