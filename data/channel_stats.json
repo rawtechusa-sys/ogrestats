@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797145772,
+  "updated_ts": 1797377374,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1975,7 +1975,8 @@
     "im_pissed_off_lets_chat_2026-12-05_025001",
     "monday_marathon_full_12_hours_2026-12-07_193452",
     "very_stoned_and_watching_the_game_awards_2026-12-10_225131",
-    "a_random_stream_for_random_menand_women_2026-12-12_232923"
+    "a_random_stream_for_random_menand_women_2026-12-12_232923",
+    "leftist_asmongold_2026-12-15_213103"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35535,6 +35536,23 @@
       "avg_chat_mpm": 4.42,
       "avg_active_chatters": 10.77,
       "percent_paused": 47.1
+    },
+    "leftist_asmongold_2026-12-15_213103": {
+      "stream_id": "leftist_asmongold_2026-12-15_213103",
+      "title": "Leftist Asmongold",
+      "start_ts": 1797370263,
+      "end_ts": null,
+      "duration_sec": null,
+      "youtube_archive_id": null,
+      "source_platform": "twitch",
+      "total_donations_usd": 32.97,
+      "donation_count": 18,
+      "donations_per_min": null,
+      "peak_viewers": 190,
+      "avg_viewers": 145.42,
+      "avg_chat_mpm": 5.25,
+      "avg_active_chatters": 14.63,
+      "percent_paused": 83.0
     }
   }
 }
