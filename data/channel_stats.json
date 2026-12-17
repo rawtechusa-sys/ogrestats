@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797406422,
+  "updated_ts": 1797494664,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1977,7 +1977,8 @@
     "very_stoned_and_watching_the_game_awards_2026-12-10_225131",
     "a_random_stream_for_random_menand_women_2026-12-12_232923",
     "leftist_asmongold_2026-12-15_213103",
-    "leftist_asmongold_2026-12-15_225546"
+    "leftist_asmongold_2026-12-15_225546",
+    "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35571,6 +35572,23 @@
       "avg_chat_mpm": 5.05,
       "avg_active_chatters": 11.99,
       "percent_paused": 54.2
+    },
+    "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721": {
+      "stream_id": "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721",
+      "title": "A Robust And Meaningful Just Chatting Experience",
+      "start_ts": 1797477441,
+      "end_ts": 1797494441,
+      "duration_sec": 17000,
+      "youtube_archive_id": null,
+      "source_platform": "twitch",
+      "total_donations_usd": 184.25,
+      "donation_count": 43,
+      "donations_per_min": 0.6503,
+      "peak_viewers": 175,
+      "avg_viewers": 133.77,
+      "avg_chat_mpm": 4.47,
+      "avg_active_chatters": 10.86,
+      "percent_paused": 62.4
     }
   }
 }
