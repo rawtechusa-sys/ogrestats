@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797494664,
+  "updated_ts": 1797662100,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1978,7 +1978,8 @@
     "a_random_stream_for_random_menand_women_2026-12-12_232923",
     "leftist_asmongold_2026-12-15_213103",
     "leftist_asmongold_2026-12-15_225546",
-    "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721"
+    "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721",
+    "just_venting_for_a_bit_2026-12-19_012511"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35589,6 +35590,23 @@
       "avg_chat_mpm": 4.47,
       "avg_active_chatters": 10.86,
       "percent_paused": 62.4
+    },
+    "just_venting_for_a_bit_2026-12-19_012511": {
+      "stream_id": "just_venting_for_a_bit_2026-12-19_012511",
+      "title": "Just Venting For A Bit",
+      "start_ts": 1797643511,
+      "end_ts": 1797661870,
+      "duration_sec": 18359,
+      "youtube_archive_id": null,
+      "source_platform": "twitch",
+      "total_donations_usd": 211.23,
+      "donation_count": 51,
+      "donations_per_min": 0.6903,
+      "peak_viewers": 181,
+      "avg_viewers": 139.5,
+      "avg_chat_mpm": 5.47,
+      "avg_active_chatters": 12.89,
+      "percent_paused": 64.1
     }
   }
 }
