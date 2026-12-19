@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797494666,
+  "updated_ts": 1797662103,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -171,7 +171,8 @@
     "a_random_stream_for_random_menand_women_2026-12-12_232923",
     "leftist_asmongold_2026-12-15_213103",
     "leftist_asmongold_2026-12-15_225546",
-    "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721"
+    "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721",
+    "just_venting_for_a_bit_2026-12-19_012511"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2136,6 +2137,16 @@
     "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721": {
       "title": "A Robust And Meaningful Just Chatting Experience",
       "start_ts": 1797477441,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": null,
+      "source_platform": "twitch"
+    },
+    "just_venting_for_a_bit_2026-12-19_012511": {
+      "title": "Just Venting For A Bit",
+      "start_ts": 1797643511,
       "youtube_archive_id": null,
       "archive_org_id": null,
       "archive_start_ts": null,
@@ -5087,6 +5098,113 @@
           "moderator": null,
           "reason": null,
           "stream_id": "leftist_asmongold_2026-12-15_225546"
+        }
+      ]
+    },
+    "richandthebirds": {
+      "platforms": {
+        "twitch": {
+          "status": "active",
+          "since": 1797646463.517,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "1505595864"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797646463,
+          "platform": "twitch",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "just_venting_for_a_bit_2026-12-19_012511",
+          "inferred": true
+        },
+        {
+          "ts": 1797646373,
+          "platform": "twitch",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "just_venting_for_a_bit_2026-12-19_012511"
+        }
+      ]
+    },
+    "guskoerniguh": {
+      "platforms": {
+        "twitch": {
+          "status": "banned",
+          "since": 1797652522,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "1620871943"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797652522,
+          "platform": "twitch",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "just_venting_for_a_bit_2026-12-19_012511"
+        }
+      ]
+    },
+    "blakestarr": {
+      "platforms": {
+        "twitch": {
+          "status": "banned",
+          "since": 1797653687,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "80834815"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797653687,
+          "platform": "twitch",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "just_venting_for_a_bit_2026-12-19_012511"
+        }
+      ]
+    },
+    "blackzombiez": {
+      "platforms": {
+        "twitch": {
+          "status": "banned",
+          "since": 1797657085,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "187493144"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797657085,
+          "platform": "twitch",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "just_venting_for_a_bit_2026-12-19_012511"
         }
       ]
     }
