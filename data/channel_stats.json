@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797662100,
+  "updated_ts": 1797930300,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1979,7 +1979,8 @@
     "leftist_asmongold_2026-12-15_213103",
     "leftist_asmongold_2026-12-15_225546",
     "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721",
-    "just_venting_for_a_bit_2026-12-19_012511"
+    "just_venting_for_a_bit_2026-12-19_012511",
+    "richard_burnell_live_2026-12-22_014711"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35607,6 +35608,23 @@
       "avg_chat_mpm": 5.47,
       "avg_active_chatters": 12.89,
       "percent_paused": 64.1
+    },
+    "richard_burnell_live_2026-12-22_014711": {
+      "stream_id": "richard_burnell_live_2026-12-22_014711",
+      "title": "RICHARD BURNELL LIVE",
+      "start_ts": 1797904031,
+      "end_ts": 1797930086,
+      "duration_sec": 26055,
+      "youtube_archive_id": null,
+      "source_platform": "twitch",
+      "total_donations_usd": 557.15,
+      "donation_count": 71,
+      "donations_per_min": 1.283,
+      "peak_viewers": 223,
+      "avg_viewers": 163.26,
+      "avg_chat_mpm": 6.46,
+      "avg_active_chatters": 13.67,
+      "percent_paused": 55.8
     }
   }
 }
