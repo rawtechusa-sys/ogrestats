@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797662103,
+  "updated_ts": 1797930302,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -172,7 +172,8 @@
     "leftist_asmongold_2026-12-15_213103",
     "leftist_asmongold_2026-12-15_225546",
     "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721",
-    "just_venting_for_a_bit_2026-12-19_012511"
+    "just_venting_for_a_bit_2026-12-19_012511",
+    "richard_burnell_live_2026-12-22_014711"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2147,6 +2148,16 @@
     "just_venting_for_a_bit_2026-12-19_012511": {
       "title": "Just Venting For A Bit",
       "start_ts": 1797643511,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": null,
+      "source_platform": "twitch"
+    },
+    "richard_burnell_live_2026-12-22_014711": {
+      "title": "RICHARD BURNELL LIVE",
+      "start_ts": 1797904031,
       "youtube_archive_id": null,
       "archive_org_id": null,
       "archive_start_ts": null,
@@ -5205,6 +5216,89 @@
           "moderator": null,
           "reason": null,
           "stream_id": "just_venting_for_a_bit_2026-12-19_012511"
+        }
+      ]
+    },
+    "PPPsFutureBoywife": {
+      "platforms": {
+        "kick": {
+          "status": "active",
+          "since": 1797910422.0,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "1000788600"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797910422,
+          "platform": "kick",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "richard_burnell_live_2026-12-22_014711",
+          "inferred": true
+        },
+        {
+          "ts": 1797909626,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "richard_burnell_live_2026-12-22_014711"
+        }
+      ]
+    },
+    "LynkzQD": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797922972,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "3686274"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797922972,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "richard_burnell_live_2026-12-22_014711"
+        }
+      ]
+    },
+    "Jimmy_Firecracker": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1797927412,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "1000786161"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797927412,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "richard_burnell_live_2026-12-22_014711"
         }
       ]
     }
