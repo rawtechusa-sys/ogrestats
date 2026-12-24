@@ -5,9 +5,9 @@
 <!-- archive-progress:start -->
 ## Archive progress
 
-![Archived VODs: 1,720 / 1,979 (86.9%)](data/progress/vods.svg)
+![Archived VODs: 1,666 / 1,907 (87.4%)](data/progress/vods.svg)
 
-![Captions: 1,812 / 1,816 (99.8%)](data/progress/captions.svg)
+![Captions: 1,737 / 1,743 (99.7%)](data/progress/captions.svg)
 
-**163** of 1,979 streams are completely missing: no archive copy, no restream VOD, and the YouTube VOD is gone.
+**164** of 1,907 streams are completely missing: no archive copy, no restream VOD, and the YouTube VOD is gone.
 <!-- archive-progress:end -->
