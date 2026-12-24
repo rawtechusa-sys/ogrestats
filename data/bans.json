@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797930302,
+  "updated_ts": 1798094493,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -173,7 +173,8 @@
     "leftist_asmongold_2026-12-15_225546",
     "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721",
     "just_venting_for_a_bit_2026-12-19_012511",
-    "richard_burnell_live_2026-12-22_014711"
+    "richard_burnell_live_2026-12-22_014711",
+    "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2164,6 +2165,16 @@
       "segments": null,
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142": {
+      "title": "A Christmas Eve (Eve) Marathon For Men (And Men)",
+      "start_ts": 1798054902,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "NzI2uTD_Bq0",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -5299,6 +5310,78 @@
           "moderator": "ReviewTechUSALIVE",
           "reason": null,
           "stream_id": "richard_burnell_live_2026-12-22_014711"
+        }
+      ]
+    },
+    "DrunkDriverJr": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1798062733,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "123889644"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798062733,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142"
+        }
+      ]
+    },
+    "mupuflo": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1798084674,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "1002924627"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798084674,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142"
+        }
+      ]
+    },
+    "BlindDaughter": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1798089637,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "40102609"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798089637,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142"
         }
       ]
     }
