@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798094474,
+  "updated_ts": 1798105732,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -908,13 +908,14 @@
     "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721",
     "just_venting_for_a_bit_2026-12-19_012511",
     "richard_burnell_live_2026-12-22_014711",
-    "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142"
+    "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+    "marathon_part_2_2026-12-24_064127"
   ],
   "commands": {
     "men": 7,
-    "eric": 327,
+    "eric": 328,
     "phil": 664,
-    "stan": 503,
+    "stan": 504,
     "masterchief": 171,
     "harman": 236,
     "trump": 309,
@@ -1514,7 +1515,7 @@
     "cc": 1,
     "reviewxzibitusa": 1,
     "smash": 1,
-    "bob": 126,
+    "bob": 128,
     "bishops": 1,
     "gamer": 1,
     "knuckles": 1,
@@ -11054,9 +11055,50 @@
       "segments": null,
       "source_vod_id": "NzI2uTD_Bq0",
       "source_platform": "youtube"
+    },
+    "marathon_part_2_2026-12-24_064127": {
+      "title": "MARATHON PART 2",
+      "start_ts": 1798094487,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": null,
+      "source_platform": "twitch"
     }
   },
   "messages": [
+    {
+      "ts": 1798098391,
+      "username": "bloodygb2",
+      "platform": "twitch",
+      "stream_id": "marathon_part_2_2026-12-24_064127",
+      "message": "Cheer100 Eric: use code pants pisser to save 20% on adult diapers",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798098299,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "marathon_part_2_2026-12-24_064127",
+      "message": "Cheer100 Bob: Use the code Anal Stretch Marks to save 20% off your Tru Blu subscription!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798096091,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "marathon_part_2_2026-12-24_064127",
+      "message": "Cheer100 Stan: I know EXACTLY how this guy is feeling! You aren\u2019t going to believe this Rich but I had a similar experience happen to me too on MULTIPLE occasions with that Chris Hansen guy and I was innocent! Bob: Oh Stanley you aren\u2019t fooling anyone! The only person I know who is more into black and white cocks is Richard Massucci himself! Rich, now that we are on Twitch can you please kiss a cock bird and show \u2018em how it\u2019s done?",
+      "commands": [
+        "stan",
+        "bob"
+      ]
+    },
     {
       "ts": 1798092124,
       "username": "@AK86-e4l",
