@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798094490,
+  "updated_ts": 1798105747,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1981,7 +1981,8 @@
     "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721",
     "just_venting_for_a_bit_2026-12-19_012511",
     "richard_burnell_live_2026-12-22_014711",
-    "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142"
+    "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+    "marathon_part_2_2026-12-24_064127"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35643,6 +35644,23 @@
       "avg_chat_mpm": 7.58,
       "avg_active_chatters": 18.77,
       "percent_paused": 56.6
+    },
+    "marathon_part_2_2026-12-24_064127": {
+      "stream_id": "marathon_part_2_2026-12-24_064127",
+      "title": "MARATHON PART 2",
+      "start_ts": 1798094487,
+      "end_ts": 1798105540,
+      "duration_sec": 11053,
+      "youtube_archive_id": null,
+      "source_platform": "twitch",
+      "total_donations_usd": 19.98,
+      "donation_count": 11,
+      "donations_per_min": 0.1085,
+      "peak_viewers": 144,
+      "avg_viewers": 113.4,
+      "avg_chat_mpm": 2.65,
+      "avg_active_chatters": 7.07,
+      "percent_paused": 38.0
     }
   }
 }
