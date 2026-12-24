@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797930282,
+  "updated_ts": 1798094474,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -907,19 +907,20 @@
     "leftist_asmongold_2026-12-15_225546",
     "a_robust_and_meaningful_just_chatting_experience_2026-12-17_031721",
     "just_venting_for_a_bit_2026-12-19_012511",
-    "richard_burnell_live_2026-12-22_014711"
+    "richard_burnell_live_2026-12-22_014711",
+    "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142"
   ],
   "commands": {
-    "men": 6,
-    "eric": 320,
-    "phil": 659,
-    "stan": 495,
+    "men": 7,
+    "eric": 327,
+    "phil": 664,
+    "stan": 503,
     "masterchief": 171,
     "harman": 236,
-    "trump": 306,
-    "moist": 45,
+    "trump": 309,
+    "moist": 46,
     "dagoth": 6,
-    "zesty": 40,
+    "zesty": 41,
     "linus": 41,
     "grandpa": 29,
     "girlfriend": 12,
@@ -936,9 +937,9 @@
     "hour": 2,
     "remember": 3,
     "theory": 5,
-    "dsp": 85,
+    "dsp": 92,
     "something": 3,
-    "witch": 5,
+    "witch": 6,
     "agreement": 1,
     "asmrguy": 1,
     "chewbacca": 1,
@@ -1509,16 +1510,17 @@
     "hand": 1,
     "harmen": 1,
     "lavari": 3,
-    "dramatic": 3,
+    "dramatic": 4,
     "cc": 1,
     "reviewxzibitusa": 1,
     "smash": 1,
-    "bob": 110,
+    "bob": 126,
     "bishops": 1,
     "gamer": 1,
     "knuckles": 1,
     "evangelicals": 1,
-    "trickster": 1
+    "trickster": 1,
+    "zerotwo": 2
   },
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -11042,9 +11044,448 @@
       "segments": null,
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142": {
+      "title": "A Christmas Eve (Eve) Marathon For Men (And Men)",
+      "start_ts": 1798054902,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "NzI2uTD_Bq0",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1798092124,
+      "username": "@AK86-e4l",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Phil: What is love? Baby don't hurt me... Don't hurt me... No mo",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1798092073,
+      "username": "kali8676",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Cheer100 Bob: What do you call a woman who poops her pants wearing a thong? A log splitter.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798090158,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Cheer100 Phil: how much to watch video I emailed you Rich. Let's watch something hilarious. Also it not that long man.",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1798090097,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "bob: men, it appears pickachu has evolved! it is now ropeatchu",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798089573,
+      "username": "@DigitalMelanin",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Trump: Rich listen, have a 12 hour stream of just this beat looping",
+      "commands": [
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798087287,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Cheer100 Bob: And now a Christmas classic! Eric: I saw Daddy kissing Santa Claus! Underneath the mistletoe last night! He didn't see me creep down the stairs to have a peep cause he thought that I was fucked up in my bedroom, drunk and fast asleep!  Bob: Awwww\u2026 it\u2019s sweet that Eric still believes in Santa Claus, and that someday Keemstar will hire him!",
+      "commands": [
+        "bob",
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798084860,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Cheer100 Eric: Rich I had an Android tablet like that back in the day and even though the video was low resolution and the frame rate was choppy I was able to fire off many knuckle children with one hand while rage posting with my other hand! Bob: Oh you poor little bastard\u2026 those wasted bursts were your last chance to breed and produce a 0.5 Bit Eric Junior!",
+      "commands": [
+        "eric",
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798083777,
+      "username": "fiftypesos03",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Cheer100 Eric: She had dumps like a truck, truck, truck. Thighs like what, what, what. Baby, move your butt, butt, butt. Uh, I think I'll sing it again. She had dumps like a truck, truck, truck. Thighs like what, what, what. All night long. Let me see that thong",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798083069,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Dsp: I would be a natural fit begging for money on QVC but since they don't know what's hip with the kids,they never called me ! I should ban them !",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798082119,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Bob: ahhhhhh! fuck yeah! I let out a yuge fart!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798081953,
+      "username": "@devinlyda",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Witch: I herald its beginning\u2026I herald your end\u2026I herald\u2026the green screen.",
+      "commands": [
+        "witch"
+      ]
+    },
+    {
+      "ts": 1798081326,
+      "username": "@darkknightlogician",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Bob: Play video games, lose half of us. Let's ago!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798080001,
+      "username": "@qb3540",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Trump: So a Enwah cant have personal time for himself, DAMN!. Dont u got friends/family to hang out with while hes gone?",
+      "commands": [
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798079197,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Bob: attention all men! we have a man emergency! I repeat a man emergency! a mans dick stopped working! we must use all resources to make his cock great again! mobilize the swartz master strike force!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798078791,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Bob: ho! ho! ho! fuck a hoe! blow a load! sniff my feet, while i beat my meat to a beat! it would be a treat! Stan: now that's my kind of poetry! woo!",
+      "commands": [
+        "bob",
+        "stan"
+      ]
+    },
+    {
+      "ts": 1798078544,
+      "username": "@Phillippaulburnell",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "DSP: Wings won\u2019t call me back. It\u2019s Kat\u2019s fault!!!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798077073,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Cheer100 Bob: Good evening Richard! Seeing your tasty pepperoni nipples has given me the inspiration to order a hot pizza and to share it with no one... except perhaps another man, a man with an ass! (eating)",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798076932,
+      "username": "@TheJostler",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Bob: Yes. You're a man with kind breasts, Richard.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798076675,
+      "username": "@TheJostler",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Bob: Merry Christmas, you kind breasted man. I got out of work & ate my weight in Reese's cups, so now tomorrow morning I will drop multiple Yule logs",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798074787,
+      "username": "@yapyapjr8908",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Moist: show us your peanutbutter complexion.",
+      "commands": [
+        "moist"
+      ]
+    },
+    {
+      "ts": 1798072988,
+      "username": "@PhilsLostDoorDashShrimp",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "STAN: oh yeah turns me on (thwomp) (yoda) (oof) ee",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1798071698,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Cheer100 Stan: Ho Ho Ho! Merry Christmas everyone! Richie this season I am playing Santa Claus and I\u2019m recruiting a very special elf to help me. Oh hey, there\u2019s an elf! Come here little guy and spread those cheeks for Grandpa! Eric: No leave me alone! I am not an elf I am a hairy gnome that had too much to drink and ended up in a gay bar! Zesty: Girl please! Whatever you bisexual little gnome! Stan: Gay, Straight, or Bi, if you spread for bread, than you\u2019re Stanley\u2019s little guy! (thwomp)",
+      "commands": [
+        "stan",
+        "eric",
+        "zesty"
+      ]
+    },
+    {
+      "ts": 1798063545,
+      "username": "@bammersvabamm822",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Look at this healthy man on screen. So robust and ready to take on everyone on world of warcraft Phil: Everyone who grifts on me needs to be Banned!!!",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1798060773,
+      "username": "@Phillippaulburnell",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "DSP: I\u2019m the best salesman there is! RAW!!!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798059727,
+      "username": "@devinlyda",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Zerotwo: :banana::banana::banana:birds",
+      "commands": [
+        "zerotwo"
+      ]
+    },
+    {
+      "ts": 1798059563,
+      "username": "@joshloungin",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Rich lets get nood, wearing aprons that floss around our fat and make big greasy burritos. Phil: Afk ack ack that sound stupid. donate to me instead",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1798058266,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Zerotwo: \u97d3\u3002\u97d3\u30fc\u97d3\u3002\u97d3\u3002\u97d3\u97d3\u3002\u97d3\u97d3\u3002\u97d3\u3002\u97d3\u30fc\u97d3\u3002\u97d3\u3002\u97d3\u97d3\u3002\u97d3\u30fc\u97d3\u3002\u97d3\u97d3\u3002\u97d3\u3002",
+      "commands": [
+        "zerotwo"
+      ]
+    },
+    {
+      "ts": 1798057613,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Dsp: Mmmm Oh Yeah! Phillip, Burnell, is a Maaan!!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798057527,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Cheer100 Bob: Richard it\u2019s quite simple, your start the stream on YouTube with rated G material and then go to Twitch! Dsp: Rated G means Kat, cats, and hugs! And donations! Eric: Next is the PG content where I show off my hairy gnome chest while drunkily threatening people! Stan: And finally we goto Kick and R rated content where I end up going NC 17 or is that NC 13? Uh oh, I think I\u2019m going to get arrested again!",
+      "commands": [
+        "bob",
+        "dsp",
+        "eric",
+        "stan"
+      ]
+    },
+    {
+      "ts": 1798056972,
+      "username": "@FoilGrimTimmy",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Eric: Hey Richie guess who (gunshot). Now for me (gunshot). DSP: I out last everyone again, now I can finally nerf off in peace",
+      "commands": [
+        "eric",
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798056669,
+      "username": "@BoodyChew1999",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Stan: Rich your streams amuse me and are always hilarious, just wishing you and your family a merry Christmas. Did someone mention inches? Ew Yeah!",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1798056448,
+      "username": "@Selene_Graves",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "dramatic: Sparkles smother me with your tits",
+      "commands": [
+        "dramatic"
+      ]
+    },
+    {
+      "ts": 1798056287,
+      "username": "@PPPs_HRT",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Stan: I want you under my Xmas tree. ban Sparkles",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1798056022,
+      "username": "@mphickman",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Council of men: Contrary to popular belief, having a cute doctor put her finger in your behind is deeply uncomfortable.",
+      "commands": [
+        "men"
+      ]
+    },
+    {
+      "ts": 1798055815,
+      "username": "@richandthebirds-rk2vc",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Eric: RTU! Merry Xmas to all and to all 8 beers! a",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798055721,
+      "username": "@DarthOmegas",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "bob: who has an insatiable love for the birds?",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798055619,
+      "username": "thechange1ing",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Cheer100 Stan: Listen, I got a really nice yule log you can throw on the fire. You just gotta give me a second to prime it up. *fap *fap *fap Awwwwww THERE IT IS! Now throw it on the...oh wait OW! OW! OOOOOOWWWW! OOOOOOOWWWWWWW!",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1798055603,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Bob: hohoho I'm hard! I am robust! I am a man! a man among men. I am him, and will always be him! embrace the power of the farts! merry fucking hoho!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798055521,
+      "username": "@jorethor",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "trump: enjoys birds, succulent birds, birds",
+      "commands": [
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798055486,
+      "username": "@Phillippaulburnell",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Phil: Wash your balls! In the shower!! I am a skinny hairy man that\u2019s not muscular!",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1798055462,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Dsp: Ack Ack Ack itsa, Pig with a Party Hat!! Hallo, Mister Piggy",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798055451,
+      "username": "@aajmc",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
+      "message": "Bob: Time enjoy succulent, robust birds",
+      "commands": [
+        "bob"
+      ]
+    },
     {
       "ts": 1797920538,
       "username": "bloodygb2",
