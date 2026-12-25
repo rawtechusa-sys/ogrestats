@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798105750,
+  "updated_ts": 1798177655,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -175,7 +175,8 @@
     "just_venting_for_a_bit_2026-12-19_012511",
     "richard_burnell_live_2026-12-22_014711",
     "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
-    "marathon_part_2_2026-12-24_064127"
+    "marathon_part_2_2026-12-24_064127",
+    "a_christmas_eve_marathon_2026-12-24_223345"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2186,6 +2187,16 @@
       "segments": null,
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "a_christmas_eve_marathon_2026-12-24_223345": {
+      "title": "A Christmas Eve Marathon",
+      "start_ts": 1798151625,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "q4POxSvvn1g",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -5441,6 +5452,318 @@
           "moderator": "ReviewTechUSALIVE",
           "reason": null,
           "stream_id": "marathon_part_2_2026-12-24_064127"
+        }
+      ]
+    },
+    "RTUsblindedMackenzie": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1798152605,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "1003493857"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798152605,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "jasonoconnor3194": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798154556,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCbBPE3pKBzJbxHMnNnbuO3g"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798154556,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "Jay-e7v1u": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798154970,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCVgh2CXm9RC_Cj0WnG6g3tg"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798154970,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "SunnyWaffles": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1798156862,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "33143030"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798156862,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "chrise8275": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798157244,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCeXiU9LllQ3cw9PfkSErX5w"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798157244,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "ElevenWhat": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1798158900,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "1001342526"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798158900,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "daemeonthorn4929": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798158929,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCQ2JAaOnBpEMObldWfaUuFw"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798158929,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "JordanFadeaway": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798159435,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCS38xm3uqTr-QYVfzQIjSBw"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798159435,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "SDBS6996": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1798161261,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "105856966"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798161261,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "ReviewTechChina": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798162785,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCQtSgAr0v0nYGcveyrRs-ww"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798162785,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "Strigabruder": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1798167697,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "46392239"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798167697,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "SMOKELIJAH": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798169604,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCfeb-3wIn6zL2BJwobwcd6Q"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798169604,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+        }
+      ]
+    },
+    "DrUmarJohnson5150": {
+      "platforms": {
+        "kick": {
+          "status": "banned",
+          "since": 1798171837,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "105520818"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798171837,
+          "platform": "kick",
+          "type": "ban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": "ReviewTechUSALIVE",
+          "reason": null,
+          "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
         }
       ]
     }
