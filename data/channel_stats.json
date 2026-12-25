@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798105747,
+  "updated_ts": 1798177653,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1982,7 +1982,8 @@
     "just_venting_for_a_bit_2026-12-19_012511",
     "richard_burnell_live_2026-12-22_014711",
     "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
-    "marathon_part_2_2026-12-24_064127"
+    "marathon_part_2_2026-12-24_064127",
+    "a_christmas_eve_marathon_2026-12-24_223345"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35661,6 +35662,23 @@
       "avg_chat_mpm": 2.65,
       "avg_active_chatters": 7.07,
       "percent_paused": 38.0
+    },
+    "a_christmas_eve_marathon_2026-12-24_223345": {
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "title": "A Christmas Eve Marathon",
+      "start_ts": 1798151625,
+      "end_ts": 1798177433,
+      "duration_sec": 25808,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "total_donations_usd": 563.48,
+      "donation_count": 150,
+      "donations_per_min": 1.31,
+      "peak_viewers": 437,
+      "avg_viewers": 365.52,
+      "avg_chat_mpm": 8.78,
+      "avg_active_chatters": 20.87,
+      "percent_paused": 50.3
     }
   }
 }
