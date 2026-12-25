@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798177637,
+  "updated_ts": 1798180763,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -910,7 +910,8 @@
     "richard_burnell_live_2026-12-22_014711",
     "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
     "marathon_part_2_2026-12-24_064127",
-    "a_christmas_eve_marathon_2026-12-24_223345"
+    "a_christmas_eve_marathon_2026-12-24_223345",
+    "a_christmas_eve_marathon_2026-12-25_063107"
   ],
   "commands": {
     "men": 7,
@@ -11073,6 +11074,16 @@
     "a_christmas_eve_marathon_2026-12-24_223345": {
       "title": "A Christmas Eve Marathon",
       "start_ts": 1798151625,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "q4POxSvvn1g",
+      "source_platform": "youtube"
+    },
+    "a_christmas_eve_marathon_2026-12-25_063107": {
+      "title": "A Christmas Eve Marathon",
+      "start_ts": 1798180267,
       "youtube_archive_id": null,
       "archive_org_id": null,
       "archive_start_ts": null,
