@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798105732,
+  "updated_ts": 1798177637,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -909,21 +909,22 @@
     "just_venting_for_a_bit_2026-12-19_012511",
     "richard_burnell_live_2026-12-22_014711",
     "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
-    "marathon_part_2_2026-12-24_064127"
+    "marathon_part_2_2026-12-24_064127",
+    "a_christmas_eve_marathon_2026-12-24_223345"
   ],
   "commands": {
     "men": 7,
-    "eric": 328,
-    "phil": 664,
-    "stan": 504,
+    "eric": 335,
+    "phil": 667,
+    "stan": 508,
     "masterchief": 171,
     "harman": 236,
-    "trump": 309,
+    "trump": 315,
     "moist": 46,
     "dagoth": 6,
     "zesty": 41,
     "linus": 41,
-    "grandpa": 29,
+    "grandpa": 30,
     "girlfriend": 12,
     "twist": 8,
     "johnny": 6,
@@ -938,7 +939,7 @@
     "hour": 2,
     "remember": 3,
     "theory": 5,
-    "dsp": 92,
+    "dsp": 99,
     "something": 3,
     "witch": 6,
     "agreement": 1,
@@ -1515,13 +1516,16 @@
     "cc": 1,
     "reviewxzibitusa": 1,
     "smash": 1,
-    "bob": 128,
+    "bob": 138,
     "bishops": 1,
     "gamer": 1,
     "knuckles": 1,
     "evangelicals": 1,
     "trickster": 1,
-    "zerotwo": 2
+    "zerotwo": 2,
+    "avengers": 1,
+    "happen": 1,
+    "brok": 1
   },
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -11065,9 +11069,318 @@
       "segments": null,
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "a_christmas_eve_marathon_2026-12-24_223345": {
+      "title": "A Christmas Eve Marathon",
+      "start_ts": 1798151625,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "q4POxSvvn1g",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1798177194,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Eric: review tech USA, I am preparing a new trap!",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798176000,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Cheer100 DSP: man I was gone for 3.5 hours and send one application to texas since that's now turning blue hopefully. Damn Soo much tailoring even with AI. Anyway I am running for Congress next time elect so I can pass bill eradicate and burn down all alcohol stores ABC and have shria law so people don't kill themselves in DUI. Yours truly",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798175555,
+      "username": "crunchy_denim",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Cheer100  bob: keep the change ya filthy animals",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798175192,
+      "username": "@qb3540",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Phil: WE WISH U A MERRY BURSTMAS! WE WISH U A MERRY BURSTMAS! WE WISH U A MERRY BURSTMAS & STICKY NEW YEAR! Trump: High Tarrifs we bring to u and your kin, high Tarrifs & Grapists 4 da happy new year!",
+      "commands": [
+        "phil",
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798171281,
+      "username": "evistosf",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Cheer100 Eric: Listen Rich, I never did anything like this. I spoke with several underage girls but they all turned me down and weren\u2019t even remotely interested once they saw how shabby and gnome-like I am. But since they aren\u2019t coming over, what do you say to coming over to my place and we can wrestle! Stan: Don\u2019t do it Rich! I used to use the old \u2018take your shirt off so we can wrestle\u2019 line myself! It\u2019s a trap!",
+      "commands": [
+        "eric",
+        "stan"
+      ]
+    },
+    {
+      "ts": 1798171100,
+      "username": "crunchy_denim",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Cheer100  bob: big granny teacher tees",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798169600,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Bob: ahhh the ps tripple. the lords console motha fucka!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798168828,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Bob: men, Santa claus is already doing passes! Stan: oh yea loads of Christmas cheer are raining down from the sky! holy shit! Grandpa: god dammit santa! my ass cannot hold any more of you cheer! oh god it burns! fuck you!",
+      "commands": [
+        "bob",
+        "stan",
+        "grandpa"
+      ]
+    },
+    {
+      "ts": 1798165178,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Cheer100 DSP: Holy shit, the balloon just blew. Confetti and latex everywhere. One kid\u2019s covered in it. Trump: Beautiful burst, Phil. Big, wet, loud\u2026 people are saying it\u2019s the best one they\u2019ve ever seen. Tremendous load of confetti. Nobody does balloons like us. DSP: There\u2019s sticky shit in my hair and I think some went in my mouth. Trump: That\u2019s success, Phil. You\u2019re tasting victory. Most men never get that lucky. Now stop crying and enjoy the afterglow.",
+      "commands": [
+        "dsp",
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798165142,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Cheer100 DSP Holy shit, the balloon just blew. Confetti and latex everywhere. One kid\u2019s covered in it. Trump: Beautiful burst, Phil. Big, wet, loud\u2026 people are saying it\u2019s the best one they\u2019ve ever seen. Tremendous load of confetti. Nobody does balloons like us. DSP: There\u2019s sticky shit in my hair and I think some went in my mouth. Trump: That\u2019s success, Phil. You\u2019re tasting victory. Most men never get that lucky. Now stop crying and enjoy the afterglow.",
+      "commands": [
+        "trump",
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798164622,
+      "username": "@PunkGam3r",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Bob: 2 years of men support, fart into the night!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798161988,
+      "username": "@DoubleAgentX-1",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Dsp: merry Christmas! Tis the season of giving! to me! Ree! And I know that you were given plenty of money so you have no excuse! Brok: will you shut up already? Go learn what a rainy day fund is.",
+      "commands": [
+        "dsp",
+        "brok"
+      ]
+    },
+    {
+      "ts": 1798160825,
+      "username": "@BoodyChew1999",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Stan: :musical_note: You better not scream, you better not shout, you know what grandpa's excited about. please spread the cheeks and go to town :musical_note:",
+      "commands": [
+        "stan"
+      ]
+    },
+    {
+      "ts": 1798160139,
+      "username": "aaj_mc",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Phil: I am opening Pok\u00e9mon pac. It\u2019s just part of my chill stream. Cheer100",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1798159942,
+      "username": "aaj_mc",
+      "platform": "twitch",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Cheer100 Bob: Ritch hope everybody will enjoy succulent and robust birds tomorrow",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798158850,
+      "username": "@DeportedSicilianGamer",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Listen Rich here's whats gonna happen: Annex Jay Hooft to coerce him your editor again without pay and he has to live with Becky for room and board.",
+      "commands": [
+        "happen"
+      ]
+    },
+    {
+      "ts": 1798157250,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Eric: it\u2019s ok to have a few drinks, it\u2019s chritmass",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798155705,
+      "username": "@AK86-e4l",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "DSP: I'm gonna Phil your well hung stocking",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798154292,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Eric: review tech USA, what do you want for Christmas? Maybe a good editor to help you with shorts videos?",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798153854,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Eric: Rich, maybe Blade should try Adderall ?",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798153521,
+      "username": "@AK86-e4l",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Bob: Hot pepper. Two stepper. Eric's a pants wetter. Rich's birds. Lay turds. Curse words. DSP is a nerd. Birds",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798153473,
+      "username": "@tougeruzbay",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Phil: Merry Christmas and New Years Burst Eve you manley menly men and its gonna rain in my area for this week and next week, gonna have to buss",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1798153387,
+      "username": "@Colin1994-v1v",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Trump: aldo mendez is the new press Secretary of State wiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiuiuuuuuuuuiuiiiiii",
+      "commands": [
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798153259,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Eric: Rich do you think GTA6 is a bit woke?",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798153213,
+      "username": "@885BatmanFan",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Bob: Any bird members know Marvel comics lore? Because supposedly Dr. Doom is strong enough to withstand Magneto in Avengers: Doomsday.",
+      "commands": [
+        "bob",
+        "avengers"
+      ]
+    },
+    {
+      "ts": 1798152988,
+      "username": "@885BatmanFan",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Bob: \u201cMerry Christmas, ya filthy animal. And a happy new year.\" (If you know, you know where this line is from.)",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798152610,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Eric: Review Tech USA wish you a Merry Christmas",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798152467,
+      "username": "@niallwilliamson3540",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "DSP: last christmas I gave you my heart and the very next day, you gave it to Boogie who twisted his tipples. This year to save me from tears, i came.",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798152261,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "a_christmas_eve_marathon_2026-12-24_223345",
+      "message": "Stan: ho! ho! ho! ohhhhh yeah daddys getting rowdy! Bob: on behalf of the galactic empire of men, and all the councils, merry Christmas! fart proudly!",
+      "commands": [
+        "stan",
+        "bob"
+      ]
+    },
     {
       "ts": 1798098391,
       "username": "bloodygb2",
