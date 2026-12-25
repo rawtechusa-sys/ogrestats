@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798177655,
+  "updated_ts": 1798180785,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -176,7 +176,8 @@
     "richard_burnell_live_2026-12-22_014711",
     "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
     "marathon_part_2_2026-12-24_064127",
-    "a_christmas_eve_marathon_2026-12-24_223345"
+    "a_christmas_eve_marathon_2026-12-24_223345",
+    "a_christmas_eve_marathon_2026-12-25_063107"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2191,6 +2192,16 @@
     "a_christmas_eve_marathon_2026-12-24_223345": {
       "title": "A Christmas Eve Marathon",
       "start_ts": 1798151625,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "q4POxSvvn1g",
+      "source_platform": "youtube"
+    },
+    "a_christmas_eve_marathon_2026-12-25_063107": {
+      "title": "A Christmas Eve Marathon",
+      "start_ts": 1798180267,
       "youtube_archive_id": null,
       "archive_org_id": null,
       "archive_start_ts": null,
