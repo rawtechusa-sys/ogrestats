@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798105736,
+  "updated_ts": 1798177641,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -908,7 +908,8 @@
     "just_venting_for_a_bit_2026-12-19_012511",
     "richard_burnell_live_2026-12-22_014711",
     "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
-    "marathon_part_2_2026-12-24_064127"
+    "marathon_part_2_2026-12-24_064127",
+    "a_christmas_eve_marathon_2026-12-24_223345"
   ],
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10442,6 +10443,16 @@
       "segments": null,
       "source_vod_id": null,
       "source_platform": "twitch"
+    },
+    "a_christmas_eve_marathon_2026-12-24_223345": {
+      "title": "A Christmas Eve Marathon",
+      "start_ts": 1798151625,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "q4POxSvvn1g",
+      "source_platform": "youtube"
     }
   },
   "donors": {
@@ -19373,6 +19384,14 @@
     ],
     "evildetrution5426": [
       {
+        "ts": 1798154140,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "buy a gundam kit and build it on stream dickers",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796704802,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -22017,6 +22036,22 @@
     ],
     "PhilsLostDoorDashShrimp": [
       {
+        "ts": 1798161042,
+        "type": "superchat",
+        "amount_usd": 2.11,
+        "amount_raw": "A$2.99",
+        "message": "Phil thinks he\u2019s Kayfabe. Presenting lies as fact.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798160286,
+        "type": "superchat",
+        "amount_usd": 2.11,
+        "amount_raw": "A$2.99",
+        "message": "DSP:my only good pull was on may 1st 2016. Ack ack",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1798072988,
         "type": "superchat",
         "amount_usd": 2.11,
@@ -22276,6 +22311,22 @@
       }
     ],
     "DigitalMelanin": [
+      {
+        "ts": 1798164420,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Ban Pro Pak",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798159768,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 ReviewTechUSA2  gift memberships",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798089573,
         "type": "membership",
@@ -24234,6 +24285,30 @@
       }
     ],
     "Austin_Norris": [
+      {
+        "ts": 1798169600,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: ahhh the ps tripple. the lords console motha fucka!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798168828,
+        "type": "superchat",
+        "amount_usd": 20.0,
+        "amount_raw": "$20.00",
+        "message": "Bob: men, Santa claus is already doing passes! Stan: oh yea loads of Christmas cheer are raining down from the sky! holy shit! Grandpa: god dammit santa! my ass cannot hold any more of you cheer! oh god it burns! fuck you!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152261,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Stan: ho! ho! ho! ohhhhh yeah daddys getting rowdy! Bob: on behalf of the galactic empire of men, and all the councils, merry Christmas! fart proudly!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798090097,
         "type": "superchat",
@@ -28002,6 +28077,14 @@
       }
     ],
     "TheJostler": [
+      {
+        "ts": 1798163855,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 ReviewTechUSA2  gift memberships",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798076932,
         "type": "superchat",
@@ -42931,6 +43014,14 @@
     ],
     "Blaqk_Sheep": [
       {
+        "ts": 1798160933,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 47 months",
+        "message": "hey pops remember this the holidays are a crazy time but the new year is soon to be here let's get through this month the new year is almost here.:sweat_droplets::water_pistol:",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1794876369,
         "type": "membership",
         "amount_usd": 1.99,
@@ -45150,6 +45241,14 @@
       }
     ],
     "Selene_Graves": [
+      {
+        "ts": 1798157142,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "A jolly large man and his Christmas sack.Cucumbers",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798056448,
         "type": "superchat",
@@ -47976,6 +48075,14 @@
       }
     ],
     "DarthOmegas": [
+      {
+        "ts": 1798155037,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Got Mass Effect andromeda to try again this time on pc, such a dam buggy mess till this day even the HDR mappings are borked",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798055721,
         "type": "membership",
@@ -71903,6 +72010,54 @@
     ],
     "respergu13": [
       {
+        "ts": 1798177194,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Eric: review tech USA, I am preparing a new trap!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798157250,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Eric: it\u2019s ok to have a few drinks, it\u2019s chritmass",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798154292,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Eric: review tech USA, what do you want for Christmas? Maybe a good editor to help you with shorts videos?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153854,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Eric: Rich, maybe Blade should try Adderall ?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153259,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Eric: Rich do you think GTA6 is a bit woke?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152610,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Eric: Review Tech USA wish you a Merry Christmas",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796699191,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -73593,6 +73748,22 @@
     ],
     "KayNubbs": [
       {
+        "ts": 1798168351,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Large Man Supporter!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798161827,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Merry Christmas to you Rich and to your brasts. And to all men. And all birds. Let us enjoy one final Christmas before world war 3 starts at midnight",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796708709,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -74314,6 +74485,14 @@
       }
     ],
     "qb3540": [
+      {
+        "ts": 1798175192,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Phil: WE WISH U A MERRY BURSTMAS! WE WISH U A MERRY BURSTMAS! WE WISH U A MERRY BURSTMAS & STICKY NEW YEAR! Trump: High Tarrifs we bring to u and your kin, high Tarrifs & Grapists 4 da happy new year!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798080001,
         "type": "superchat",
@@ -76481,6 +76660,22 @@
     ],
     "BlackPopeye44": [
       {
+        "ts": 1798174796,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 ReviewTechUSA2  gift memberships",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798162993,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 59 months",
+        "message": "59 months MERRY CHRISTMAS",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1790996235,
         "type": "membership",
         "amount_usd": 1.99,
@@ -78334,6 +78529,14 @@
       }
     ],
     "Phoenix12157": [
+      {
+        "ts": 1798158821,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I have arrived. what did I miss? Just got in from Christmas Eve dinner sucks out there but luckily I live in a bunker condo with heated garage parking",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798070003,
         "type": "superchat",
@@ -87187,6 +87390,14 @@
     ],
     "DoubleAgentX-1": [
       {
+        "ts": 1798161988,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "Dsp: merry Christmas! Tis the season of giving! to me! Ree! And I know that you were given plenty of money so you have no excuse! Brok: will you shut up already? Go learn what a rainy day fund is.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796698567,
         "type": "superchat",
         "amount_usd": 10.0,
@@ -87452,6 +87663,38 @@
       }
     ],
     "AK86-e4l": [
+      {
+        "ts": 1798175722,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Can we watch the video I requested earlier?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798163888,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Can we watch you react to the Jaboody Dubs Health Inspector video?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798155705,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "DSP: I'm gonna Phil your well hung stocking",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153521,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: Hot pepper. Two stepper. Eric's a pants wetter. Rich's birds. Lay turds. Curse words. DSP is a nerd. Birds",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798092124,
         "type": "superchat",
@@ -91819,6 +92062,14 @@
     ],
     "Various_Melons": [
       {
+        "ts": 1798171271,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 22 months",
+        "message": "She was just trying to get 35,000 cupcakes :cupcake:",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1794971906,
         "type": "membership",
         "amount_usd": 1.99,
@@ -92662,6 +92913,22 @@
       }
     ],
     "evistosf": [
+      {
+        "ts": 1798171783,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Rich that police office is laboring to breathe worse than me! Officer Tracy must be a chain smoker with asthma! No Health Care for you! Pull yourself up by your own bootstraps like I did when I was exempted from military service for bone spurs in my feet!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798171281,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Eric: Listen Rich, I never did anything like this. I spoke with several underage girls but they all turned me down and weren\u2019t even remotely interested once they saw how shabby and gnome-like I am. But since they aren\u2019t coming over, what do you say to coming over to my place and we can wrestle! Stan: Don\u2019t do it Rich! I used to use the old \u2018take your shirt off so we can wrestle\u2019 line myself! It\u2019s a trap!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798098299,
         "type": "bits",
@@ -99708,6 +99975,14 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1798152467,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "DSP: last christmas I gave you my heart and the very next day, you gave it to Boogie who twisted his tipples. This year to save me from tears, i came.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798069597,
         "type": "superchat",
@@ -107179,6 +107454,14 @@
     ],
     "BoodyChew1999": [
       {
+        "ts": 1798160825,
+        "type": "superchat",
+        "amount_usd": 6.75,
+        "amount_raw": "\u00a35.00",
+        "message": "Stan: :musical_note: You better not scream, you better not shout, you know what grandpa's excited about. please spread the cheeks and go to town :musical_note:",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1798057774,
         "type": "superchat",
         "amount_usd": 2.7,
@@ -108332,6 +108615,22 @@
       }
     ],
     "change1ing": [
+      {
+        "ts": 1798176569,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "that jake paul KO earlier tonight was satisfying.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798171383,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 56 months",
+        "message": "Rich your shoulders on fire.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1796708961,
         "type": "superchat",
@@ -109651,6 +109950,14 @@
     ],
     "Carl.Wilson.82": [
       {
+        "ts": 1798162432,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 ReviewTechUSA2  gift memberships",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796333479,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -110324,6 +110631,62 @@
       }
     ],
     "RushilPatel-oe7hn": [
+      {
+        "ts": 1798162404,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "How about the video where it was about an eight-year-old kid murdering somebody because he played Grand Theft Auto 4?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798162238,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Remember that video you made about a lady being kidnaped for her PSP?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798161376,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Could you react to joshscorchers ea fails list after phill",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798161209,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "It would be super ironic if the Saudis shut down electronic arts",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798160945,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "I predict that one day EA will be shut down",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798160592,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "What was the worst thing that EA ever did",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798156817,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "I wouldn\u2019t be surprised if rare studios closes down soon",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798085835,
         "type": "superchat",
@@ -111313,6 +111676,22 @@
     ],
     "PeterGriffinTAD": [
       {
+        "ts": 1798154344,
+        "type": "superchat",
+        "amount_usd": 5.02,
+        "amount_raw": "CA$6.99",
+        "message": "Man my OCD was unbearable at one point in my life and had to be medicated for it.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153623,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Merry Christmas Bird Father!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796673529,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -111538,6 +111917,22 @@
       }
     ],
     "Colin1994-v1v": [
+      {
+        "ts": 1798153483,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "He\u2019s in GTA six I\u2019m not going to spoil",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153387,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Trump: aldo mendez is the new press Secretary of State wiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiuiuuuuuuuuiuiiiiii",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1796365476,
         "type": "superchat",
@@ -112440,6 +112835,14 @@
       }
     ],
     "rtusburritoeattingbrother": [
+      {
+        "ts": 1798162310,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "It wasn't ReviewTechChina. it's ReviewChinaUSA",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1796709727,
         "type": "superchat",
@@ -113470,6 +113873,22 @@
       }
     ],
     "Juicyb00ch": [
+      {
+        "ts": 1798166628,
+        "type": "superchat",
+        "amount_usd": 99.99,
+        "amount_raw": "$99.99",
+        "message": ":sweat_droplets:",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798166194,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": ":sweat_droplets::eyes:",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798079106,
         "type": "superchat",
@@ -117249,6 +117668,30 @@
     ],
     "WiiklyReviews": [
       {
+        "ts": 1798176617,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "it was Congratulations with adams family beat",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798176503,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "i remember last year you did something for me.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798176415,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Yo Rich I just celebrated my 40th Birthday Yesterday I cant believe it 40 years on this Earth. Also Happy Christmas to all of you too!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796681746,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -117756,6 +118199,14 @@
       }
     ],
     "TheTenoray": [
+      {
+        "ts": 1798154257,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Large Man Supporter!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798055793,
         "type": "superchat",
@@ -139033,6 +139484,54 @@
     ],
     "DeportedSicilianGamer": [
       {
+        "ts": 1798159723,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Listen Rich in 2027 we need you to do a stream with WingsofRedemption and Papa gut together",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798158850,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Listen Rich here's whats gonna happen: Annex Jay Hooft to coerce him your editor again without pay and he has to live with Becky for room and board.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798154485,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Kegseth just hired an openly racist white nationalist anti islamist as head of religious affairs at the Pentagon. They did it today to bury the story.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153941,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Rich u gotta watch the clip of the KO. So good",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153826,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "JAKE PAUL JUST GOT KnOCKED TF OUT :face_with_tears_of_joy::face_with_tears_of_joy::face_with_tears_of_joy:",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153169,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I'm tuning in to see you review US technology.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1798073200,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -142116,6 +142615,38 @@
       }
     ],
     "Brenden.Sutton": [
+      {
+        "ts": 1798168332,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "I\u2019m listening to the stream and quietly listening to the lord of the rings on audiobook! This lady was dead serious caught with a side piece along with all of this? WOW :star_struck: what amazing parenting!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153635,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "I was offered o my grad night from high school 500 dollars for a whole full script of addy\u2019s so you do the math :abacus: i obviously said no",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153466,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "The fellowship of the ring in the lord of the rings trilogy set out from Rivendell on the 25th of December! Merry Christmas from the council of men!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153109,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "The knights of the old republic & Simpsons hit & run remakes have me far more excited for any video game release than GTA 6 ever did! That\u2019s just me",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798055739,
         "type": "superchat",
@@ -149367,6 +149898,14 @@
     ],
     "KevinBelmontLuna": [
       {
+        "ts": 1798154834,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I like shorts, they're comfy and easy to wear!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1798078176,
         "type": "membership",
         "amount_usd": 1.99,
@@ -149955,6 +150494,14 @@
     ],
     "MrInternetMan": [
       {
+        "ts": 1798168995,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 22 months",
+        "message": "Is DK oldies a scam? No.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796333112,
         "type": "membership",
         "amount_usd": 1.99,
@@ -150115,6 +150662,14 @@
     ],
     "PunkGam3r": [
       {
+        "ts": 1798164622,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 24 months",
+        "message": "Bob: 2 years of men support, fart into the night!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796365388,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -150180,6 +150735,14 @@
       }
     ],
     "Ms.Sparkles": [
+      {
+        "ts": 1798166037,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I'm stalking PPP HRT! she likes it!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798059712,
         "type": "giftmembership",
@@ -155443,6 +156006,14 @@
     ],
     "GlamerousFrog": [
       {
+        "ts": 1798159778,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 37 months",
+        "message": "Got my sister an RG35XX PRO all setup with Knulli",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796338298,
         "type": "sub",
         "amount_usd": 5.99,
@@ -156004,6 +156575,14 @@
       }
     ],
     "tougeruzbay": [
+      {
+        "ts": 1798153473,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Phil: Merry Christmas and New Years Burst Eve you manley menly men and its gonna rain in my area for this week and next week, gonna have to buss",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1796697703,
         "type": "superchat",
@@ -156776,6 +157355,14 @@
       }
     ],
     "darce2019": [
+      {
+        "ts": 1798171986,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "How much to get you to wear a pair of daisy dukes",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798084317,
         "type": "superchat",
@@ -165199,6 +165786,22 @@
     ],
     "violationentertainment": [
       {
+        "ts": 1798176087,
+        "type": "superchat",
+        "amount_usd": 3.53,
+        "amount_raw": "A$5.00",
+        "message": "Stan:Zuck yorn ipplels. Zuck Zuck yorn ippels. While I'm fahten. While I'm fahten, please believe me. Zuck yorn ipplels. Zuck Zuck yorn ippels. Uhhhh!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798171520,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 ReviewTechUSA2  gift memberships",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1798072442,
         "type": "superchat",
         "amount_usd": 1.41,
@@ -167888,6 +168491,14 @@
       }
     ],
     "FreedomtowerStudios": [
+      {
+        "ts": 1798174158,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 53 months",
+        "message": "Good evening Bird Father! Merry Christmas! Just got home from spending 9 Days in Chicago! My first time being there. Its a great city!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1796698840,
         "type": "superchat",
@@ -171116,6 +171727,22 @@
       }
     ],
     "PutoPlatano": [
+      {
+        "ts": 1798173174,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Listen play me a sensual lullaby about Carlos :rooster:",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798172275,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Merry Birdmas to all with a BobLavari blessed nite",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798067927,
         "type": "superchat",
@@ -182123,6 +182750,14 @@
     ],
     "chrisvw352": [
       {
+        "ts": 1798152267,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 ReviewTechUSA2  gift memberships",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1793407411,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -184420,6 +185055,22 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1798170473,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Kind of weird, but I\u2019m at my in-laws and they live like I don\u2019t know 10 minutes 15 minutes away from Phil and that guy is not broke.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798167278,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 32 months",
+        "message": "I forgot I was subbed well here\u2019s to another year of watching vods and some love. Merry Christmas sir",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1793743029,
         "type": "membership",
@@ -187531,6 +188182,14 @@
     ],
     "videotasticz": [
       {
+        "ts": 1798168666,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 65 months",
+        "message": "MERRY JIZZMAS EVE FATHER! May your hole be filled with cheer and stuffing. Here's to another year of birds and men. Tell Intro Guy I love him",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1794279810,
         "type": "membership",
         "amount_usd": 1.99,
@@ -190227,6 +190886,38 @@
     ],
     "ReviewTechChina": [
       {
+        "ts": 1798162737,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "Do you remember that time you told jkb to do shorts for your livestream and he refused? Well I\u2019ve been doing shorts of your livestream on my channel",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798162249,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "How would you solve the Palestine vs Israel issue",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798162074,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Riche you know I\u2019m your favourite troll be honest",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798161843,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Large Man Supporter!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1782750303,
         "type": "superchat",
         "amount_usd": 6.34,
@@ -192256,6 +192947,14 @@
       }
     ],
     "Mr.Substantial": [
+      {
+        "ts": 1798161931,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 29 months",
+        "message": "Merry Christmas to all! FARTAGE",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1792185881,
         "type": "membership",
@@ -195584,6 +196283,30 @@
       }
     ],
     "ComicBookChat": [
+      {
+        "ts": 1798155806,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Your stream of you covering the president debate of Trump and Biden came up you lost a lot of weight more than I even thought congrats Rich",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798155528,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "If it gets regulation fine but it depends what the regulations are",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798155378,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Ai companies are using witchcraft and psychics to make decisions at the companies I have no words",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798084739,
         "type": "superchat",
@@ -204068,6 +204791,22 @@
       }
     ],
     "FrogForce": [
+      {
+        "ts": 1798175626,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "DID II MAKE A GOOD RECCOMENDATION?!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798172850,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "my Sire, I hope you member me, I wager my Bird Reputation that the next one is funny, Title (so you can type it in youtube): Here's Why You Shouldn't Drive into a Crime Scene Mid West Saftey",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798057094,
         "type": "superchat",
@@ -359191,6 +359930,14 @@
     ],
     "RealGhostbuster": [
       {
+        "ts": 1798153490,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Merry Christmas bro and everyone here!!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1790801605,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -368884,6 +369631,14 @@
       }
     ],
     "ectormiguel": [
+      {
+        "ts": 1798162281,
+        "type": "giftmembership",
+        "amount_usd": 19.9,
+        "amount_raw": "10 gifted memberships",
+        "message": "Sent 10 ReviewTechUSA2  gift memberships",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1704082591,
         "type": "superchat",
@@ -381800,6 +382555,14 @@
       }
     ],
     "ama3583": [
+      {
+        "ts": 1798155257,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "to be honest, I rather go back to early 2010s because the problem with current gen gaming and AI is ruining almost everything in entertainment.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1702254906,
         "type": "superchat",
@@ -494943,6 +495706,14 @@
     ],
     "EldenPickle": [
       {
+        "ts": 1798167160,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "Hey Rich ...Happy holidays to you all and your pickles :cucumber:",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1794014188,
         "type": "giftmembership",
         "amount_usd": 9.95,
@@ -503042,6 +503813,14 @@
       }
     ],
     "DavidJaffeGames": [
+      {
+        "ts": 1798152634,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Merry Christmas, You Old Savings & Loan!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1661308662,
         "type": "superchat",
@@ -566903,6 +567682,22 @@
     ],
     "crunchy_denim": [
       {
+        "ts": 1798175555,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100  bob: keep the change ya filthy animals",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798171100,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100  bob: big granny teacher tees",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1797916195,
         "type": "bits",
         "amount_usd": 1.0,
@@ -567586,6 +568381,22 @@
       }
     ],
     "TheRatzor": [
+      {
+        "ts": 1798157993,
+        "type": "superchat",
+        "amount_usd": 1.17,
+        "amount_raw": "NZ$2.00",
+        "message": "Y don't these Ai hackers attack billionaire banks",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798154659,
+        "type": "superchat",
+        "amount_usd": 1.17,
+        "amount_raw": "NZ$2.00",
+        "message": "Claude Ai is amazing for modding games",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1796707354,
         "type": "superchat",
@@ -569109,6 +569920,14 @@
     ],
     "mst3k1138": [
       {
+        "ts": 1798164712,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 \"DID YOU CLOG THE TOILET!?!?!? DID YOU SHIT IN THE FUCKING TOILET AND PUT ALL THE TOILET PAPER IN THERE!?!?!?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1797651146,
         "type": "bits",
         "amount_usd": 1.0,
@@ -569262,6 +570081,14 @@
       }
     ],
     "brandonomorogieva6034": [
+      {
+        "ts": 1798152346,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 16 months",
+        "message": "what chapter of Gta 6 are you in?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1791012475,
         "type": "membership",
@@ -569734,6 +570561,38 @@
       }
     ],
     "propakistaniamericantitan": [
+      {
+        "ts": 1798176000,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 DSP: man I was gone for 3.5 hours and send one application to texas since that's now turning blue hopefully. Damn Soo much tailoring even with AI. Anyway I am running for Congress next time elect so I can pass bill eradicate and burn down all alcohol stores ABC and have shria law so people don't kill themselves in DUI. Yours truly",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798165178,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 DSP: Holy shit, the balloon just blew. Confetti and latex everywhere. One kid\u2019s covered in it. Trump: Beautiful burst, Phil. Big, wet, loud\u2026 people are saying it\u2019s the best one they\u2019ve ever seen. Tremendous load of confetti. Nobody does balloons like us. DSP: There\u2019s sticky shit in my hair and I think some went in my mouth. Trump: That\u2019s success, Phil. You\u2019re tasting victory. Most men never get that lucky. Now stop crying and enjoy the afterglow.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798165142,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 DSP Holy shit, the balloon just blew. Confetti and latex everywhere. One kid\u2019s covered in it. Trump: Beautiful burst, Phil. Big, wet, loud\u2026 people are saying it\u2019s the best one they\u2019ve ever seen. Tremendous load of confetti. Nobody does balloons like us. DSP: There\u2019s sticky shit in my hair and I think some went in my mouth. Trump: That\u2019s success, Phil. You\u2019re tasting victory. Most men never get that lucky. Now stop crying and enjoy the afterglow.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798162339,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Hey Rich, what\u2019s your take on that teacher who got arrested over the private Snapchat joke that AI flagged and sent to the FBI? It\u2019s from a Tucker Carlson Network doc called \u201cThe World Is Watching You.\u201d First Amendment angle is becoming more wild then ever before. If you\u2019re interested you can pull that video for later stream. Also, can we watch the video I sent yesterday?",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1798102673,
         "type": "bits",
@@ -571295,6 +572154,30 @@
     ],
     "Le_Royaliste_Perlino": [
       {
+        "ts": 1798156628,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Nabil not Mez sorry different friend group name",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798156465,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Its Mez btw Rich, sorry name change. Also, My mom was asking who the man on my profile is and it's from one of your streams forever ago ha, i love men",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798156271,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 55 months",
+        "message": "Merry Christmas Rich, currently driving cross country from San Francisco to Newark. Stopping at mom's in Cleveland for dinner tomorrow. Miss ya man :)",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1794634329,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -571430,6 +572313,14 @@
       }
     ],
     "shanethefortean": [
+      {
+        "ts": 1798152486,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "Do what you need to do & don't stress. It will be fine",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1795121880,
         "type": "sub",
@@ -571659,6 +572550,14 @@
     ],
     "PakConstitutionMurabit": [
       {
+        "ts": 1798152035,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 ReviewTechUSA2  gift memberships",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1796700034,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -571871,6 +572770,22 @@
     ],
     "885BatmanFan": [
       {
+        "ts": 1798153213,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: Any bird members know Marvel comics lore? Because supposedly Dr. Doom is strong enough to withstand Magneto in Avengers: Doomsday.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152988,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: \u201cMerry Christmas, ya filthy animal. And a happy new year.\" (If you know, you know where this line is from.)",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
         "ts": 1798056730,
         "type": "membership",
         "amount_usd": 1.99,
@@ -572068,6 +572983,22 @@
       }
     ],
     "aaj_mc": [
+      {
+        "ts": 1798160139,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Phil: I am opening Pok\u00e9mon pac. It\u2019s just part of my chill stream. Cheer100",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798159942,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: Ritch hope everybody will enjoy succulent and robust birds tomorrow",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
       {
         "ts": 1797907686,
         "type": "bits",
@@ -572419,6 +573350,300 @@
         "amount_raw": "$9.99",
         "message": "I walk out of the room\u2026 come back, and the shirt is off. This is what I came here for. Not disappointed. Rich\u2026 Happy holidays brother!",
         "stream_id": "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142"
+      }
+    ],
+    "Yackass": [
+      {
+        "ts": 1798155783,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798155685,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798155673,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798155668,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798154565,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798154496,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798154185,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153750,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153738,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153365,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153293,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153233,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153147,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153140,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153112,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153100,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153055,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798153038,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152917,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152882,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152879,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152875,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152865,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152827,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152594,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152584,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152578,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798152540,
+        "type": "kicks",
+        "amount_usd": 0.01,
+        "amount_raw": "1 kicks",
+        "message": "gifted 1 Kicks!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      }
+    ],
+    "jasonoconnor3194": [
+      {
+        "ts": 1798154492,
+        "type": "superchat",
+        "amount_usd": 5.75,
+        "amount_raw": "\u20ac5.00",
+        "message": "you went missing for many months through the year when news was prevelent and u were no where to be seen. thats the truth u need to hear it sometimes.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      }
+    ],
+    "Jay-e7v1u": [
+      {
+        "ts": 1798154938,
+        "type": "superchat",
+        "amount_usd": 2.3,
+        "amount_raw": "\u20ac2.00",
+        "message": "ur sub count grows but u go missing months on end.",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      }
+    ],
+    "questingforthequest": [
+      {
+        "ts": 1798155325,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Large Man Supporter!",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      }
+    ],
+    "sage_tangent6692": [
+      {
+        "ts": 1798160813,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "do we know if Phil still pouring money into WWE champions or did the cards fully cover his gambling addiction",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      },
+      {
+        "ts": 1798159915,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 18 months",
+        "message": "a livestream Poughkeepsie man stream",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      }
+    ],
+    "sonicmanthebest": [
+      {
+        "ts": 1798163870,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "cheer100",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
+      }
+    ],
+    "SMOKELIJAH": [
+      {
+        "ts": 1798169554,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Go watch your kids rich. Can\u2019t wait for the casino",
+        "stream_id": "a_christmas_eve_marathon_2026-12-24_223345"
       }
     ]
   }
