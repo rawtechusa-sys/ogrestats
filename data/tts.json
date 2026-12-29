@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798180763,
+  "updated_ts": 1798536480,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -910,16 +910,17 @@
     "richard_burnell_live_2026-12-22_014711",
     "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
     "marathon_part_2_2026-12-24_064127",
-    "a_christmas_eve_marathon_2026-12-24_223345"
+    "a_christmas_eve_marathon_2026-12-24_223345",
+    "random_short_stream_2026-12-29_035656"
   ],
   "commands": {
     "men": 7,
-    "eric": 335,
-    "phil": 667,
-    "stan": 508,
+    "eric": 336,
+    "phil": 668,
+    "stan": 509,
     "masterchief": 171,
     "harman": 236,
-    "trump": 315,
+    "trump": 322,
     "moist": 46,
     "dagoth": 6,
     "zesty": 41,
@@ -939,7 +940,7 @@
     "hour": 2,
     "remember": 3,
     "theory": 5,
-    "dsp": 99,
+    "dsp": 105,
     "something": 3,
     "witch": 6,
     "agreement": 1,
@@ -1486,7 +1487,7 @@
     "optimus": 1,
     "language": 1,
     "forrest": 2,
-    "biden": 12,
+    "biden": 13,
     "abuser": 1,
     "dickers": 1,
     "pirate": 1,
@@ -1516,7 +1517,7 @@
     "cc": 1,
     "reviewxzibitusa": 1,
     "smash": 1,
-    "bob": 138,
+    "bob": 141,
     "bishops": 1,
     "gamer": 1,
     "knuckles": 1,
@@ -11079,9 +11080,117 @@
       "segments": null,
       "source_vod_id": "q4POxSvvn1g",
       "source_platform": "youtube"
+    },
+    "random_short_stream_2026-12-29_035656": {
+      "title": "Random Short Stream",
+      "start_ts": 1798516616,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": null,
+      "source_platform": "twitch"
     }
   },
   "messages": [
+    {
+      "ts": 1798530597,
+      "username": "bloodygb2",
+      "platform": "twitch",
+      "stream_id": "random_short_stream_2026-12-29_035656",
+      "message": "Cheer100 Dsp: I am a man, therefore I exist. I want to whip out my menacing missile to celebrate but Kat is at Tyrone's. Eric: you'll have to settle for me !",
+      "commands": [
+        "dsp",
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798530149,
+      "username": "crunchy_denim",
+      "platform": "twitch",
+      "stream_id": "random_short_stream_2026-12-29_035656",
+      "message": "Dsp: classic bully syndrome hit those who they think wont punch back Cheer100",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798523279,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "random_short_stream_2026-12-29_035656",
+      "message": "Cheer100 DSP: Hey Rich. And what's up guys. Damn We lost power from 8am to 10pm today...bro I can't possibly imagine we cry about not having power for half an hour while look at Cuba, Palestine, and Iran. Makes me absolute ENRAGED! Anyway. Trump: Shut up Phil! U know I am liar and I will do all war crimes for next two years. Back to you Phil. DSP: fhuck u dtrump now support my stream",
+      "commands": [
+        "dsp",
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798521953,
+      "username": "captain_salt_47",
+      "platform": "twitch",
+      "stream_id": "random_short_stream_2026-12-29_035656",
+      "message": "Cheer100 DSP: Rich listen, I am no longer asking, I am DEMANDING that you give me more contributions. I am double dipping into both WWE Champions and TCG. I need that money, I really really do.",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798521273,
+      "username": "captain_salt_47",
+      "platform": "twitch",
+      "stream_id": "random_short_stream_2026-12-29_035656",
+      "message": "Cheer100 DSP: I planted the card purely for my own ego, the dents didn't even give me enough money to cover for my resealed card pack. I so desperately seek validation from people that will give it to me. now please give me more money for more pack rips",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798520443,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "random_short_stream_2026-12-29_035656",
+      "message": "Cheer100 Bob: rip some ass while ripping open cards. Be a man! Trump: oh shit,  surprise anal leakage! My only weakness! Phil: give me money assholes so I can pull more hogans! hit those goals now! Or I'll ban you! I am invicible. I'm the boss bitch, go fuck yourselves!",
+      "commands": [
+        "bob",
+        "trump",
+        "phil"
+      ]
+    },
+    {
+      "ts": 1798519360,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "random_short_stream_2026-12-29_035656",
+      "message": "Cheer100 bob: let's release the epstein files! Trump: oh look missles! Stan: let release those files daddy! Trump: oh shit look st those bombs! Biden: release the fucking files asshole! Trump: aww fuck lets bomb Iran again!",
+      "commands": [
+        "bob",
+        "trump",
+        "stan",
+        "biden"
+      ]
+    },
+    {
+      "ts": 1798517373,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "random_short_stream_2026-12-29_035656",
+      "message": "Cheer100 Trump: let's start the new year with a bang! Ready the nuclear warheads! It will be a tremendously tremendous firework show. Ignore the death. Nothing to see!",
+      "commands": [
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798517205,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "random_short_stream_2026-12-29_035656",
+      "message": "Cheer100 Bob: build a thermonuclear reactor in your house with a box of scraps! Be a man. In other news let's blow up Cuba! Trump: i will ensure peace through destruction!",
+      "commands": [
+        "bob",
+        "trump"
+      ]
+    },
     {
       "ts": 1798177194,
       "username": "@respergu13",
