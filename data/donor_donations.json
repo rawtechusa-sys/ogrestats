@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798180768,
+  "updated_ts": 1798536484,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -909,7 +909,8 @@
     "richard_burnell_live_2026-12-22_014711",
     "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
     "marathon_part_2_2026-12-24_064127",
-    "a_christmas_eve_marathon_2026-12-24_223345"
+    "a_christmas_eve_marathon_2026-12-24_223345",
+    "random_short_stream_2026-12-29_035656"
   ],
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10453,6 +10454,16 @@
       "segments": null,
       "source_vod_id": "q4POxSvvn1g",
       "source_platform": "youtube"
+    },
+    "random_short_stream_2026-12-29_035656": {
+      "title": "Random Short Stream",
+      "start_ts": 1798516616,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": null,
+      "source_platform": "twitch"
     }
   },
   "donors": {
@@ -45104,6 +45115,14 @@
     ],
     "misslekaboom": [
       {
+        "ts": 1798522376,
+        "type": "giftsub",
+        "amount_usd": 29.95,
+        "amount_raw": "5 1000",
+        "message": "gifted 5 subs to the community!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1798057559,
         "type": "giftsub",
         "amount_usd": 29.95,
@@ -45727,6 +45746,14 @@
       }
     ],
     "Dublinpapi": [
+      {
+        "ts": 1798516671,
+        "type": "sub",
+        "amount_usd": 9.99,
+        "amount_raw": "2000",
+        "message": "resubscribed (9 months)!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
       {
         "ts": 1797643838,
         "type": "giftsub",
@@ -46366,6 +46393,14 @@
     ],
     "burrito_massuci": [
       {
+        "ts": 1798533094,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "1000",
+        "message": "resubscribed (13 months)!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1797906347,
         "type": "giftsub",
         "amount_usd": 11.98,
@@ -46899,6 +46934,14 @@
       }
     ],
     "webb416": [
+      {
+        "ts": 1798521006,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
       {
         "ts": 1797926221,
         "type": "giftsub",
@@ -76577,6 +76620,14 @@
       }
     ],
     "SmokingSocks220": [
+      {
+        "ts": 1798521265,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "Happy Holidays Father",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
       {
         "ts": 1796080537,
         "type": "membership",
@@ -181372,6 +181423,14 @@
     ],
     "sean_reagan": [
       {
+        "ts": 1798520943,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 I\u2019m a magician who can draw anyone\u2019s card. What? No, I\u2019m not going to flip it over and show the card. I don\u2019t care if other YouTubers flip the card over. I don\u2019t care what other losers think.",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1797907118,
         "type": "giftsub",
         "amount_usd": 29.95,
@@ -181837,6 +181896,14 @@
       }
     ],
     "freedomtower_studios": [
+      {
+        "ts": 1798518270,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "BREASTS AND ROBUST MEN. LISTEN, BIRDS",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
       {
         "ts": 1795126357,
         "type": "sub",
@@ -182601,6 +182668,14 @@
       }
     ],
     "sirreginaldfannybottom": [
+      {
+        "ts": 1798525506,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
       {
         "ts": 1783649624,
         "type": "giftsub",
@@ -186070,6 +186145,14 @@
     ],
     "bloodygb2": [
       {
+        "ts": 1798530597,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Dsp: I am a man, therefore I exist. I want to whip out my menacing missile to celebrate but Kat is at Tyrone's. Eric: you'll have to settle for me !",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1798098391,
         "type": "bits",
         "amount_usd": 1.0,
@@ -189290,6 +189373,38 @@
     ],
     "chevydude454": [
       {
+        "ts": 1798520443,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: rip some ass while ripping open cards. Be a man! Trump: oh shit,  surprise anal leakage! My only weakness! Phil: give me money assholes so I can pull more hogans! hit those goals now! Or I'll ban you! I am invicible. I'm the boss bitch, go fuck yourselves!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
+        "ts": 1798519360,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 bob: let's release the epstein files! Trump: oh look missles! Stan: let release those files daddy! Trump: oh shit look st those bombs! Biden: release the fucking files asshole! Trump: aww fuck lets bomb Iran again!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
+        "ts": 1798517373,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Trump: let's start the new year with a bang! Ready the nuclear warheads! It will be a tremendously tremendous firework show. Ignore the death. Nothing to see!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
+        "ts": 1798517205,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Bob: build a thermonuclear reactor in your house with a box of scraps! Be a man. In other news let's blow up Cuba! Trump: i will ensure peace through destruction!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1797908031,
         "type": "bits",
         "amount_usd": 1.0,
@@ -190440,6 +190555,14 @@
     ],
     "Captain_Salt_47": [
       {
+        "ts": 1798522280,
+        "type": "giftsub",
+        "amount_usd": 17.97,
+        "amount_raw": "3 1000",
+        "message": "gifted 3 subs to the community!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1797906416,
         "type": "giftsub",
         "amount_usd": 17.97,
@@ -190587,6 +190710,14 @@
       }
     ],
     "kayne_woolley": [
+      {
+        "ts": 1798524682,
+        "type": "giftsub",
+        "amount_usd": 29.95,
+        "amount_raw": "5 1000",
+        "message": "gifted 5 subs to the community!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
       {
         "ts": 1796953154,
         "type": "giftsub",
@@ -567682,6 +567813,30 @@
     ],
     "crunchy_denim": [
       {
+        "ts": 1798530303,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100  bob and weave oh yes wheres bubba.",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
+        "ts": 1798530149,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Dsp: classic bully syndrome hit those who they think wont punch back Cheer100",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
+        "ts": 1798523532,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100  it was the radical left that bomb cuba",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1798175555,
         "type": "bits",
         "amount_usd": 1.0,
@@ -570562,6 +570717,14 @@
     ],
     "propakistaniamericantitan": [
       {
+        "ts": 1798523279,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 DSP: Hey Rich. And what's up guys. Damn We lost power from 8am to 10pm today...bro I can't possibly imagine we cry about not having power for half an hour while look at Cuba, Palestine, and Iran. Makes me absolute ENRAGED! Anyway. Trump: Shut up Phil! U know I am liar and I will do all war crimes for next two years. Back to you Phil. DSP: fhuck u dtrump now support my stream",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1798176000,
         "type": "bits",
         "amount_usd": 1.0,
@@ -572476,6 +572639,14 @@
     ],
     "Vabamm": [
       {
+        "ts": 1798522543,
+        "type": "sub",
+        "amount_usd": 5.99,
+        "amount_raw": "Prime",
+        "message": "resubscribed (2 months)!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1796964609,
         "type": "kicks",
         "amount_usd": 5.0,
@@ -573188,6 +573359,22 @@
     ],
     "captain_salt_47": [
       {
+        "ts": 1798521953,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 DSP: Rich listen, I am no longer asking, I am DEMANDING that you give me more contributions. I am double dipping into both WWE Champions and TCG. I need that money, I really really do.",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
+        "ts": 1798521273,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 DSP: I planted the card purely for my own ego, the dents didn't even give me enough money to cover for my resealed card pack. I so desperately seek validation from people that will give it to me. now please give me more money for more pack rips",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
+      {
         "ts": 1797908662,
         "type": "bits",
         "amount_usd": 1.0,
@@ -573197,6 +573384,14 @@
       }
     ],
     "put0platano": [
+      {
+        "ts": 1798524698,
+        "type": "giftsub",
+        "amount_usd": 5.99,
+        "amount_raw": "1 1000",
+        "message": "gifted 1 subs to the community!",
+        "stream_id": "random_short_stream_2026-12-29_035656"
+      },
       {
         "ts": 1797913936,
         "type": "bits",
