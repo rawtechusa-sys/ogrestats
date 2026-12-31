@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798536495,
+  "updated_ts": 1798709181,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1984,7 +1984,8 @@
     "a_christmas_eve_eve_marathon_for_men_and_men_2026-12-23_194142",
     "marathon_part_2_2026-12-24_064127",
     "a_christmas_eve_marathon_2026-12-24_223345",
-    "random_short_stream_2026-12-29_035656"
+    "random_short_stream_2026-12-29_035656",
+    "marathon_stream_2026-12-30_193755"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35697,6 +35698,23 @@
       "avg_chat_mpm": 3.64,
       "avg_active_chatters": 9.7,
       "percent_paused": 61.2
+    },
+    "marathon_stream_2026-12-30_193755": {
+      "stream_id": "marathon_stream_2026-12-30_193755",
+      "title": "Marathon Stream",
+      "start_ts": 1798659475,
+      "end_ts": null,
+      "duration_sec": null,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "total_donations_usd": 761.19,
+      "donation_count": 170,
+      "donations_per_min": null,
+      "peak_viewers": 453,
+      "avg_viewers": 356.47,
+      "avg_chat_mpm": 7.01,
+      "avg_active_chatters": 16.82,
+      "percent_paused": 66.1
     }
   }
 }
