@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798764831,
+  "updated_ts": 1798796115,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1987,7 +1987,8 @@
     "random_short_stream_2026-12-29_035656",
     "marathon_stream_2026-12-30_193755",
     "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647",
-    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040"
+    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040",
+    "marathon_pt2_2027-01-01_005143"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35751,6 +35752,23 @@
       "avg_chat_mpm": 9.5,
       "avg_active_chatters": 18.38,
       "percent_paused": 80.8
+    },
+    "marathon_pt2_2027-01-01_005143": {
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "title": "Marathon PT.2",
+      "start_ts": 1798764703,
+      "end_ts": 1798795901,
+      "duration_sec": 31198,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "total_donations_usd": 622.31,
+      "donation_count": 137,
+      "donations_per_min": 1.1968,
+      "peak_viewers": 421,
+      "avg_viewers": 361.1,
+      "avg_chat_mpm": 7.61,
+      "avg_active_chatters": 18.85,
+      "percent_paused": 61.2
     }
   }
 }
