@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798764834,
+  "updated_ts": 1798796119,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -180,7 +180,8 @@
     "random_short_stream_2026-12-29_035656",
     "marathon_stream_2026-12-30_193755",
     "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647",
-    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040"
+    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040",
+    "marathon_pt2_2027-01-01_005143"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2241,6 +2242,16 @@
       "segments": null,
       "source_vod_id": null,
       "source_platform": "kick"
+    },
+    "marathon_pt2_2027-01-01_005143": {
+      "title": "Marathon PT.2",
+      "start_ts": 1798764703,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "jBZnkQq5Jp4",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -5952,6 +5963,266 @@
           "moderator": "ReviewTechUSALIVE",
           "reason": null,
           "stream_id": "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647"
+        }
+      ]
+    },
+    "BobbyBluntz": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798765305,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCQ0DI4z7sbJJ4y6p1RBHz5A"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798765305,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        }
+      ]
+    },
+    "Crip-Topher52": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798765557,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UC7eHuxORMu1YvllehCTUFQw"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798765557,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        }
+      ]
+    },
+    "GoonerMcGregor": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798766152,
+          "expires_ts": null,
+          "bans": 3,
+          "timeouts": 0,
+          "user_id": "UCt36EHXD4DD3cpfuKw15kqA"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798766152,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        },
+        {
+          "ts": 1798766136,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        },
+        {
+          "ts": 1798765860,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        }
+      ]
+    },
+    "ReviewDSPsbrandcoffeeUSA": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798766273,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UC5On6rZ1HSrxAutBZyihUFw"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798766273,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        }
+      ]
+    },
+    "CmaughnnMan_vxsw": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798766907,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCM_iNlql2rSXx9MXtd91o8g"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798766907,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        }
+      ]
+    },
+    "CmonnnMan-t3kC": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798767400,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCUXhFNgIKjccPK_kbPyi8fA"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798767400,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        }
+      ]
+    },
+    "Boonsuitcase": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798769736,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCDFlJ6Zim3QWvfd_z9MvI9g"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798769736,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        }
+      ]
+    },
+    "MG42-k5l": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798772697,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCzLyNZlBD_ahZsE-SPiLhJQ"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798772697,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        }
+      ]
+    },
+    "propakistaniamericantitan": {
+      "platforms": {
+        "twitch": {
+          "status": "timed_out",
+          "since": 1798776216,
+          "expires_ts": 1798776816,
+          "bans": 0,
+          "timeouts": 1,
+          "user_id": "248598553"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798776216,
+          "platform": "twitch",
+          "type": "timeout",
+          "duration": 600,
+          "expires_ts": 1798776816,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
+        }
+      ]
+    },
+    "nicopoly2y2k": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798777845,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCFH32DkoV0DwRieOg_QgPUQ"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798777845,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "marathon_pt2_2027-01-01_005143"
         }
       ]
     }
