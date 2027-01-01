@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798709181,
+  "updated_ts": 1798764262,
   "counted_streams": [
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817",
     "a_marathon_stream_to_enjoy_while_youre_bird_watching_2026-09-30_192948",
@@ -1985,7 +1985,8 @@
     "marathon_part_2_2026-12-24_064127",
     "a_christmas_eve_marathon_2026-12-24_223345",
     "random_short_stream_2026-12-29_035656",
-    "marathon_stream_2026-12-30_193755"
+    "marathon_stream_2026-12-30_193755",
+    "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647"
   ],
   "streams": {
     "a_marathon_stream_to_watch_while_twitting_your_tipples_2026-10-02_203817": {
@@ -35715,6 +35716,23 @@
       "avg_chat_mpm": 7.01,
       "avg_active_chatters": 16.82,
       "percent_paused": 66.1
+    },
+    "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647": {
+      "stream_id": "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647",
+      "title": "A NEW YEARS EVE MAN MARATHON 4:30 PM TO 4:30 AM",
+      "start_ts": 1798753007,
+      "end_ts": 1798764026,
+      "duration_sec": 11019,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "total_donations_usd": 305.91,
+      "donation_count": 45,
+      "donations_per_min": 1.6657,
+      "peak_viewers": 417,
+      "avg_viewers": 330.57,
+      "avg_chat_mpm": 8.13,
+      "avg_active_chatters": 20.54,
+      "percent_paused": 70.7
     }
   }
 }
