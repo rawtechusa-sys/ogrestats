@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798764265,
+  "updated_ts": 1798764834,
   "counted_streams": [
     "lets_discuss_my_budget_pc_build",
     "the_bob_lavari_late_stream_2026-08-27_022739",
@@ -179,7 +179,8 @@
     "a_christmas_eve_marathon_2026-12-24_223345",
     "random_short_stream_2026-12-29_035656",
     "marathon_stream_2026-12-30_193755",
-    "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647"
+    "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647",
+    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040"
   ],
   "streams": {
     "lets_discuss_my_budget_pc_build": {
@@ -2230,6 +2231,16 @@
       "segments": null,
       "source_vod_id": "dxaME2LwAas",
       "source_platform": "youtube"
+    },
+    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040": {
+      "title": "A NEW YEARS EVE MAN MARATHON 4:30 PM TO",
+      "start_ts": 1798764040,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": null,
+      "source_platform": "kick"
     }
   },
   "users": {
