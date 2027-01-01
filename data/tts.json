@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798764806,
+  "updated_ts": 1798796099,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -914,16 +914,17 @@
     "random_short_stream_2026-12-29_035656",
     "marathon_stream_2026-12-30_193755",
     "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647",
-    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040"
+    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040",
+    "marathon_pt2_2027-01-01_005143"
   ],
   "commands": {
     "men": 7,
-    "eric": 340,
-    "phil": 669,
-    "stan": 516,
+    "eric": 352,
+    "phil": 670,
+    "stan": 518,
     "masterchief": 171,
     "harman": 236,
-    "trump": 339,
+    "trump": 343,
     "moist": 46,
     "dagoth": 6,
     "zesty": 42,
@@ -935,7 +936,7 @@
     "guys": 1,
     "chief": 4,
     "glados": 5,
-    "kratos": 30,
+    "kratos": 38,
     "doom": 27,
     "emoguy": 5,
     "chat": 2,
@@ -943,7 +944,7 @@
     "hour": 2,
     "remember": 3,
     "theory": 5,
-    "dsp": 131,
+    "dsp": 144,
     "something": 3,
     "witch": 6,
     "agreement": 1,
@@ -1507,7 +1508,7 @@
     "braco": 1,
     "requesting": 1,
     "wow": 1,
-    "obama": 1,
+    "obama": 2,
     "email": 1,
     "dune": 1,
     "code": 1,
@@ -1520,7 +1521,7 @@
     "cc": 1,
     "reviewxzibitusa": 1,
     "smash": 1,
-    "bob": 154,
+    "bob": 162,
     "bishops": 1,
     "gamer": 1,
     "knuckles": 1,
@@ -1530,7 +1531,11 @@
     "avengers": 1,
     "happen": 1,
     "brok": 1,
-    "streamed": 1
+    "streamed": 1,
+    "be": 1,
+    "shapiro": 6,
+    "rules": 1,
+    "asmr": 1
   },
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -11124,9 +11129,411 @@
       "segments": null,
       "source_vod_id": null,
       "source_platform": "kick"
+    },
+    "marathon_pt2_2027-01-01_005143": {
+      "title": "Marathon PT.2",
+      "start_ts": 1798764703,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "jBZnkQq5Jp4",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1798793850,
+      "username": "@respergu13",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Eric: review tech USA, I\u2019m starting 2027 drunk",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798790727,
+      "username": "crunchy_denim",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Dsp: Jody arias was crazy because the all she got was the provoke push Cheer100",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798790475,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Eric: Officer Dickers needs to come back when we watch police videos like this ! i want you to whip out your nightstick for me !",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798788634,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Stan: Fact. Nothing you haven't heard before, folks. Eric: Me too me too!! I was a pantspissin before it was cool. Twas warm and itchy, actually",
+      "commands": [
+        "stan",
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798784568,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Bob: uhh ak47s wernt around in ww2 dumbass.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798784347,
+      "username": "@yapyapjr8908",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Bob: Happy 2027! Hope we survive this year.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798784332,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "bob: men, I farted. first one of the year.",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798782858,
+      "username": "@TheJostler",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Eric: Rich, I posted an AI pic of Alyssa Mercante exposing her nipples and then complained about my voice being used as AI. I am a hypocritical pussy.",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798782689,
+      "username": "@bonedragon7665",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "eric: it is because I am a weak weak man",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798781755,
+      "username": "@bonedragon7665",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "eric: It is the New Year Rich Time to relax Uranus",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798780111,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Bob: my new years resolution is to bust everyday",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798780093,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 Kratos: Boy. The old year is dead. I killed it. It had it coming. New year. Same rules: train. Eat meat. Call your mother. Do not complain about the cold \u2014 the cold is honest. When the year strikes you down, you rise. Not because you are strong. Because rising is the only option that does not end in a shallow grave. BOY. More mead. Asmr: ahhhhhh please com inside. DSP: zip ur mouth",
+      "commands": [
+        "kratos",
+        "rules",
+        "asmr",
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798779962,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Trump: allrighty let's start this year off with a bang. Oops wrong button, nuclear war it is.",
+      "commands": [
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798779889,
+      "username": "@AK86-e4l",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "DSP: New year same problems",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798779687,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Dsp: Veni Vidi Vici ! I came I saw I conquered ! Emphasis on the Came ! Happy New Year Rich and chat ! All the best to you and your families !",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798779683,
+      "username": "@Austin_Norris",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Bob: happy new year men! now we masterbate!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798779152,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Dsp: are we welcoming the new year with a manly burst again ? my PS4 is ready ! I'll glaze that dualshock 4 and send it to you as my biggest fan !",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798776085,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 Shapiro: fhuK Israel fhuk Israel fhuk  Israel FHUUUUK Israel fhuk Israel fhuck gews Israel. Kratos: YOUR WISH IS MY COMMAND!!",
+      "commands": [
+        "shapiro",
+        "kratos"
+      ]
+    },
+    {
+      "ts": 1798775848,
+      "username": "@richandthebirds-rk2vc",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Eric: RTU, new year NEW BEER! YEE! AHH! gulp! men!",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798775775,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 Shapiro: fhuck Shtrael fhuck Shtrael fhuck Shtrael fhuck Shtrael fhuck Shtrael fhuck",
+      "commands": [
+        "shapiro"
+      ]
+    },
+    {
+      "ts": 1798775473,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 OBAMA: Happy New Year's Eve, hey Rich, hi guys, what's up? I'm watching Sneeko reacting, Alex Jones waging the war. Meanwhile things are popping off in 2027. Kratos: yeeeeeeeeeeeeeees! Want me send the link here?",
+      "commands": [
+        "obama",
+        "kratos"
+      ]
+    },
+    {
+      "ts": 1798775364,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Dsp: just let me love you Dammit !!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798775142,
+      "username": "propakistaniamericantitan",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 KRATOS: Strong is not safe! Weaker men are always right! Ask Troy! Ask the bones! SHAPIRO: But Israel keeps surviving! KRATOS: Clinging on is not living! The guilty always cling longest! SHAPIRO: Guilty? KRATOS: Pathetic AND guilty! Only cure is the axe! SHAPIRO: And Israel? KRATOS: A name! A story! NOTHING! Kratos ends it! SHAPIRO: Just a matter of time! KRATOS: Always was! The land stays! The men leave WITH MY AXE!",
+      "commands": [
+        "kratos",
+        "shapiro"
+      ]
+    },
+    {
+      "ts": 1798775067,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Dsp: My gaming skills aren't what's putting fast food on my table, it's my lack thereof. But I would never admit that out loud on the internet. woops!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798774968,
+      "username": "@nycbatista94",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "DSP: TAHXIC, everything is filled with Tahxisi-TEE",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798774845,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Dsp: I could get all those views and money if I did these clips myself but my ego won't let me. And now you're banned for even suggesting it. Moron !!",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798774719,
+      "username": "@nycbatista94",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Phil: Tocksisi-TEE",
+      "commands": [
+        "phil"
+      ]
+    },
+    {
+      "ts": 1798774055,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Eric: you didn't make a mistake, I am juicy !",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798772779,
+      "username": "@BloodyGB175",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "I'm home,my work week has been hell but it's done and I'm ready to ring in the new year with men ! Eric: Bring out the men ! Dsp: It's time for men !!",
+      "commands": [
+        "eric",
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798772042,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 Bob: rich tommow.  well fuck I'm banned everywhere. Everything failed. Morons canceled me. Time to sell my ass and start a new platform. Onlymen. Witness the majestic power of my hairy man breasts! And pepperoni nipples!",
+      "commands": [
+        "bob"
+      ]
+    },
+    {
+      "ts": 1798771607,
+      "username": "@sean-reagan",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Yknow I hate to have a smidge of optimism w/ AI, but I\u2019m starting to think just MAYBE it\u2019ll be: people who are actually good at what they do will be amplified by AI, and people who suck will make what people sniff out as \u201cslop.\u201d & Happy new year!",
+      "commands": [
+        "be"
+      ]
+    },
+    {
+      "ts": 1798770941,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 Bob: ahhhh i just released the last logs of 2026. And now it time to shoot the last rope. Stan: oh yea! Loads of fun woooo! Trump: we will burst forth into 2027! Dsp: I still need one last contribution for 2026! Where the fuck is my money fuckers?!",
+      "commands": [
+        "bob",
+        "stan",
+        "trump",
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798770378,
+      "username": "@DoubleAgentX-1",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Eric: ain't no one puttin' somethin' in my starfish. (door_open) Trump: get on all fours and get ready for the cheeto. Eric: it would be my honor, daddy! (augh) (augh) (slap) oh yeah! (gnome) (gnome)",
+      "commands": [
+        "eric",
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798768673,
+      "username": "@Pan-Of-Jello",
+      "platform": "youtube",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Trump: Cuba is not allowed to have birds:_Cucumber:",
+      "commands": [
+        "trump"
+      ]
+    },
+    {
+      "ts": 1798768212,
+      "username": "nevablowingbubbles1337",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "dsp: 2027 is going to be my year. I'm pumped. This is my resurgence. Detractors are mouth droolers. I'll mail you more spoons. Rich knows nothing about tech.",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798767414,
+      "username": "aessay",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 dsp: I don't know why Asmongold wanted to talk about my controversies. If I ever had the opportunity to interview Ted Bundy, I'm sure he'd expect us to talk about the Chicago Bears and Shakespeare instead of his controversies.",
+      "commands": [
+        "dsp"
+      ]
+    },
+    {
+      "ts": 1798764990,
+      "username": "quibi4k",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 Eric: It was me Rich, I restricted your channel. I cant let u sit here and talk about my bestie & secret gay lover Zach",
+      "commands": [
+        "eric"
+      ]
+    },
+    {
+      "ts": 1798764882,
+      "username": "chevydude454",
+      "platform": "twitch",
+      "stream_id": "marathon_pt2_2027-01-01_005143",
+      "message": "Cheer100 Bob: men! Fuck YouTube! They are lame and ghey! In other news, the oracle of men has spoken again. He says sometime next year a muscular massuchi will grace us with his presence. Embrace the true power of the farts. No matter the cost! Aww fuck! That rum is kicking in! I, I am seeing visions! I can see all",
+      "commands": [
+        "bob"
+      ]
+    },
     {
       "ts": 1798764250,
       "username": "quibi4k",
