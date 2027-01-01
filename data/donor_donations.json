@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798764246,
+  "updated_ts": 1798764811,
   "counted_streams": [
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421",
     "a_old_man_makes_music_live_2026-08-05_001339",
@@ -912,7 +912,8 @@
     "a_christmas_eve_marathon_2026-12-24_223345",
     "random_short_stream_2026-12-29_035656",
     "marathon_stream_2026-12-30_193755",
-    "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647"
+    "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647",
+    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040"
   ],
   "streams": {
     "a_meaningful_and_tangy_all_nighter_2026-08-05_031421": {
@@ -10486,6 +10487,16 @@
       "segments": null,
       "source_vod_id": "dxaME2LwAas",
       "source_platform": "youtube"
+    },
+    "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040": {
+      "title": "A NEW YEARS EVE MAN MARATHON 4:30 PM TO",
+      "start_ts": 1798764040,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": null,
+      "source_platform": "kick"
     }
   },
   "donors": {
@@ -574577,6 +574588,14 @@
     ],
     "quibi4k": [
       {
+        "ts": 1798764250,
+        "type": "bits",
+        "amount_usd": 1.0,
+        "amount_raw": "100 bits",
+        "message": "Cheer100 Trump: Hey Rich, U cant stream here. Did u get permission from Trey Taylor?",
+        "stream_id": "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040"
+      },
+      {
         "ts": 1798763841,
         "type": "bits",
         "amount_usd": 1.0,
@@ -575599,6 +575618,16 @@
         "amount_raw": "100 bits",
         "message": "Cheer100 Listen Rich, Flag me, spank me & call me BirdBurnell.",
         "stream_id": "a_new_years_eve_man_marathon_430_pm_to_430_am_2026-12-31_213647"
+      }
+    ],
+    "nightwing1511": [
+      {
+        "ts": 1798764128,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 5 months",
+        "message": "did you see nxtgen720 and timdog met up and fought",
+        "stream_id": "a_new_years_eve_man_marathon_430_pm_to_2027-01-01_004040"
       }
     ]
   }
